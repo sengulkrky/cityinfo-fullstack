@@ -1,0 +1,96 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 44px;
+}
+
+.city-header {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.city-intro {
+  flex: 1 1 360px;
+  min-width: 0;
+}
+
+.city-intro h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.city-intro p {
+  margin-top: 12px;
+  max-width: 620px;
+  color: var(--color-text-muted);
+}
+
+.city-intro .no-description {
+  font-style: italic;
+}
+
+.section-head {
+  margin-top: 48px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.section-head h2 {
+  font-size: 26px;
+}
+
+.alert {
+  margin-bottom: 16px;
+}
+
+.poi-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.poi-card {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.poi-info {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.poi-info h3 {
+  font-size: 20px;
+}
+
+.poi-info p {
+  margin-top: 4px;
+  color: var(--color-text-muted);
+}
+
+.poi-info .no-description {
+  font-style: italic;
+}
+
+.poi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
