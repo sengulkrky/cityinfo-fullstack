@@ -12,30 +12,7 @@
   padding-bottom: 12px;
 }
 
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: var(--color-text);
-}
-
-.brand:hover {
-  color: var(--color-text);
-}
-
-.brand-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: var(--color-primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
+/* .brand, .brand-icon and .brand-name are global (styles.css); the header logo is a bit smaller */
 .brand-name {
-  font-family: var(--font-heading);
-  font-weight: 700;
   font-size: 22px;
 }
