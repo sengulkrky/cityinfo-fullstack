@@ -34,6 +34,11 @@ export class CityListComponent {
     this.pageNumber.set(1);
   }
 
+  protected clearSearch(): void {
+    this.searchQuery.set('');
+    this.pageNumber.set(1);
+  }
+
   protected previousPage(): void {
     this.pageNumber.update((n) => n - 1);
   }

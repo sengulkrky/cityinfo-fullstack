@@ -30,7 +30,7 @@ h1 {
 
 .city-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
   gap: 24px;
   list-style: none;
   padding: 0;
@@ -60,4 +60,25 @@ h1 {
 
 .city-card .no-description {
   font-style: italic;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.pagination span {
+  font-weight: 500;
+  text-align: center;
+  min-width: 110px;
+}
+
+.loading {
+  margin-top: 32px;
+  color: var(--color-text-muted);
+  font-weight: 500;
 }

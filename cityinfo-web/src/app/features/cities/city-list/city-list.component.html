@@ -32,51 +32,127 @@
   </form>
 
   @if (citiesResource.hasValue()) {
-    @if (citiesResource.isLoading()) {
-      <small>Updating...</small>
-    }
+    @let items = citiesResource.value()?.items ?? [];
 
-    <ul class="city-grid">
-      @for (city of citiesResource.value()?.items; track city.id) {
-        <li>
-          <a class="card card-link city-card" [routerLink]="['/cities', city.id]">
-            <h2>{{ city.name }}</h2>
-            @if (city.description) {
-              <p>{{ city.description }}</p>
-            } @else {
-              <p class="no-description">No description available.</p>
-            }
-          </a>
-        </li>
-      } @empty {
-        <li>No cities found.</li>
-      }
-    </ul>
+    @if (items.length > 0) {
+      <ul class="city-grid">
+        @for (city of items; track city.id) {
+          <li>
+            <a class="card card-link city-card" [routerLink]="['/cities', city.id]">
+              <h2>{{ city.name }}</h2>
+              @if (city.description) {
+                <p>{{ city.description }}</p>
+              } @else {
+                <p class="no-description">No description available.</p>
+              }
+            </a>
+          </li>
+        }
+      </ul>
+      @if (pagination(); as p) {
+        @if (p.totalPageCount > 1) {
+          <nav class="pagination" aria-label="Pagination">
+            <button
+              class="btn"
+              type="button"
+              (click)="previousPage()"
+              [disabled]="isFirstPage() || citiesResource.isLoading()"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 12H5M12 19l-7-7 7-7" />
+              </svg>
+              Previous
+            </button>
 
-    @if (pagination(); as p) {
-      @if (p.totalPageCount > 1) {
-        <nav aria-label="Pagination">
-          <button
-            type="button"
-            (click)="previousPage()"
-            [disabled]="isFirstPage() || citiesResource.isLoading()"
-          >
-            Previous
-          </button>
-          <span>Page {{ p.currentPage }} of {{ p.totalPageCount }}</span>
-          <button
-            type="button"
-            (click)="nextPage()"
-            [disabled]="isLastPage() || citiesResource.isLoading()"
-          >
-            Next
-          </button>
-        </nav>
+            <span>Page {{ p.currentPage }} of {{ p.totalPageCount }}</span>
+
+            <button
+              class="btn"
+              type="button"
+              (click)="nextPage()"
+              [disabled]="isLastPage() || citiesResource.isLoading()"
+            >
+              Next
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </nav>
+        }
       }
+    } @else {
+      <div class="card empty-state">
+        <span class="empty-icon">
+          <svg
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-4.3-4.3" />
+          </svg>
+        </span>
+        @if (searchQuery()) {
+          <h2>No cities found for “{{ searchQuery() }}”</h2>
+          <p>Check the spelling or try another search term.</p>
+          <button class="btn" type="button" (click)="clearSearch()">Clear search</button>
+        } @else {
+          <h2>No cities yet</h2>
+          <p>There are no cities to show at the moment.</p>
+        }
+      </div>
     }
   } @else if (citiesResource.error()) {
-    <p role="alert">Could not load cities.</p>
+    <div class="card empty-state empty-state-error" role="alert">
+      <span class="empty-icon">
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
+          <path d="M12 9v4M12 17h.01" />
+        </svg>
+      </span>
+      <h2>The server is unreachable</h2>
+      <p>We couldn't load the cities. Check your connection or try again in a few minutes.</p>
+      <button class="btn btn-primary" type="button" (click)="citiesResource.reload()">
+        Try again
+      </button>
+    </div>
   } @else {
-    <p>Loading...</p>
+    <p class="loading" role="status">Loading cities…</p>
   }
 </div>
