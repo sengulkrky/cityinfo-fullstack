@@ -1,12 +1,3 @@
-.back-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 600;
-  text-decoration: none;
-  min-height: 44px;
-}
-
 .city-header {
   margin-top: 32px;
   display: flex;

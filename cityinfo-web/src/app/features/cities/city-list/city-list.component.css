@@ -76,9 +76,3 @@ h1 {
   text-align: center;
   min-width: 110px;
 }
-
-.loading {
-  margin-top: 32px;
-  color: var(--color-text-muted);
-  font-weight: 500;
-}

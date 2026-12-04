@@ -114,6 +114,39 @@ a:hover {
   font-weight: 500;
 }
 
+textarea.input {
+  min-height: 120px;
+  padding: 12px 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.required-mark {
+  color: var(--color-error-text);
+}
+
+.required-text {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.char-count {
+  align-self: flex-end;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border);
+}
+
 /* BUTTONS */
 
 .btn {
@@ -213,7 +246,8 @@ a:hover {
   gap: 8px;
 }
 
-.empty-state h2 {
+.empty-state h2,
+.empty-state h3 {
   font-size: 24px;
 }
 
@@ -245,6 +279,19 @@ a:hover {
 .empty-state-error .empty-icon {
   background: var(--color-error-soft);
   color: var(--color-error-text);
+}
+
+.empty-state-dashed {
+  border: 2px dashed var(--color-border-strong);
+  box-shadow: none;
+  background: var(--color-surface-subtle);
+}
+
+/* LOADING */
+.loading {
+  margin-top: 32px;
+  color: var(--color-text-muted);
+  font-weight: 500;
 }
 
 /* ERROR BANNER */
@@ -279,6 +326,15 @@ a:hover {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 44px;
 }
 
 /* BRAND (logo: header + auth screens) */

@@ -1,0 +1,19 @@
+.poi-form {
+  max-width: 720px;
+  margin-top: 8px;
+  padding: 32px;
+}
+
+.poi-form h1 {
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.poi-form .fields {
+  margin-top: 28px;
+  gap: 24px;
+}
+
+.poi-form .alert {
+  margin-top: 24px;
+}

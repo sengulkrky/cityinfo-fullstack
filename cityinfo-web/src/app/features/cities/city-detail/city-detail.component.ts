@@ -21,6 +21,11 @@ export class CityDetailComponent {
 
   protected readonly deleteError = signal<string | null>(null);
 
+  protected readonly isNotFound = computed(() => {
+    const error = this.cityResource.error();
+    return error instanceof HttpErrorResponse && error.status === 404;
+  });
+
   protected readonly errorMessage = computed(() => {
     const error = this.cityResource.error();
 
