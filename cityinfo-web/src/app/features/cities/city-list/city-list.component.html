@@ -1,52 +1,82 @@
-<form (submit)="search($event, searchBox.value)">
-  <label>
-    Search
-    <input #searchBox type="search" [value]="searchQuery()" />
-  </label>
-  <button type="submit">Search</button>
-</form>
+<div class="container page">
+  <h1>Cities</h1>
+  <p class="intro">Choose a city to view and manage its points of interest.</p>
+  <form class="search" (submit)="search($event, searchBox.value)">
+    <label class="sr-only" for="city-search">Search a city</label>
 
-@if (citiesResource.hasValue()) {
-  @if (citiesResource.isLoading()) {
-    <small>Updating...</small>
-  }
+    <span class="search-icon">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="7" />
+        <path d="M21 21l-4.3-4.3" />
+      </svg>
+    </span>
 
-  <ul>
-    @for (city of citiesResource.value()?.items; track city.id) {
-      <li>
-        <h2>
-          <a [routerLink]="['/cities', city.id]">{{ city.name }}</a>
-        </h2>
-        <p>{{ city.description ?? 'No description available.' }}</p>
-      </li>
-    } @empty {
-      <li>No cities found.</li>
+    <input
+      #searchBox
+      id="city-search"
+      class="input search-input"
+      type="search"
+      placeholder="Search a city…"
+      [value]="searchQuery()"
+    />
+  </form>
+
+  @if (citiesResource.hasValue()) {
+    @if (citiesResource.isLoading()) {
+      <small>Updating...</small>
     }
-  </ul>
 
-  @if (pagination(); as p) {
-    @if (p.totalPageCount > 1) {
-      <nav aria-label="Pagination">
-        <button
-          type="button"
-          (click)="previousPage()"
-          [disabled]="isFirstPage() || citiesResource.isLoading()"
-        >
-          Previous
-        </button>
-        <span>Page {{ p.currentPage }} of {{ p.totalPageCount }}</span>
-        <button
-          type="button"
-          (click)="nextPage()"
-          [disabled]="isLastPage() || citiesResource.isLoading()"
-        >
-          Next
-        </button>
-      </nav>
+    <ul class="city-grid">
+      @for (city of citiesResource.value()?.items; track city.id) {
+        <li>
+          <a class="card card-link city-card" [routerLink]="['/cities', city.id]">
+            <h2>{{ city.name }}</h2>
+            @if (city.description) {
+              <p>{{ city.description }}</p>
+            } @else {
+              <p class="no-description">No description available.</p>
+            }
+          </a>
+        </li>
+      } @empty {
+        <li>No cities found.</li>
+      }
+    </ul>
+
+    @if (pagination(); as p) {
+      @if (p.totalPageCount > 1) {
+        <nav aria-label="Pagination">
+          <button
+            type="button"
+            (click)="previousPage()"
+            [disabled]="isFirstPage() || citiesResource.isLoading()"
+          >
+            Previous
+          </button>
+          <span>Page {{ p.currentPage }} of {{ p.totalPageCount }}</span>
+          <button
+            type="button"
+            (click)="nextPage()"
+            [disabled]="isLastPage() || citiesResource.isLoading()"
+          >
+            Next
+          </button>
+        </nav>
+      }
     }
+  } @else if (citiesResource.error()) {
+    <p role="alert">Could not load cities.</p>
+  } @else {
+    <p>Loading...</p>
   }
-} @else if (citiesResource.error()) {
-  <p role="alert">Could not load cities.</p>
-} @else {
-  <p>Loading...</p>
-}
+</div>
