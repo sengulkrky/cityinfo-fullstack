@@ -1,1 +1,187 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --color-primary: #0e6b73;
+  --color-primary-hover: #0b5860;
+  --color-primary-soft: #e3f1f2;
+  --focus-ring: rgba(14, 107, 115, 0.35);
+
+  --color-text: #1b2a33;
+  --color-text-muted: #52626a;
+  --color-text-disabled: #6b7378;
+
+  --color-bg: #f6f4ee;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #fbfaf6;
+  --color-hover: #f0ede4;
+  --color-placeholder: #e8e4da;
+  --color-skeleton: #e6e2d8;
+  --color-login-panel: #d3e4eb;
+
+  --color-border: #e2ded3;
+  --color-border-strong: #d4cfc2;
+  --color-border-input: #8c877a;
+
+  --color-error: #b0302a;
+  --color-error-hover: #8f2621;
+  --color-error-text: #9b2620;
+  --color-error-border: #e7b9b4;
+  --color-error-soft: #fbeae8;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(27, 42, 51, 0.04), 0 6px 16px rgba(27, 42, 51, 0.05);
+  --shadow-card-hover: 0 1px 2px rgba(27, 42, 51, 0.06), 0 10px 24px rgba(27, 42, 51, 0.09);
+  --shadow-modal: 0 24px 60px rgba(27, 42, 51, 0.3);
+
+  --container-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+/* FORMS */
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--color-border-input);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--color-error);
+}
+
+.field-error {
+  color: var(--color-error-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--color-hover);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.btn:disabled {
+  background: var(--color-hover);
+  border-color: var(--color-border-strong);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.btn-block {
+  width: 100%;
+  min-height: 48px;
+}
+
+.btn:focus-visible,
+.input:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* ERROR BANNER */
+.alert {
+  padding: 12px 14px;
+  border: 1px solid var(--color-error-border);
+  border-radius: var(--radius-md);
+  background: var(--color-error-soft);
+  color: var(--color-error-hover);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* LAYOUT */
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}

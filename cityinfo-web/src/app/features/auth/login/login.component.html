@@ -1,35 +1,76 @@
-<form [formRoot]="loginForm">
-  <label>
-    Username
-    <input [formField]="loginForm.userName" autocomplete="username" />
-    @if (loginForm.userName().touched() && loginForm.userName().invalid()) {
-      @for (error of loginForm.userName().errors(); track error.kind) {
-        <small>{{ error.message }}</small>
+<div class="login">
+  <section class="login-panel">
+    <div class="brand">
+      <span class="brand-icon">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="#fff"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" />
+          <circle cx="12" cy="10" r="2.5" />
+        </svg>
+      </span>
+      <span class="brand-name">CityInfo</span>
+    </div>
+    <h1>Discover and manage the best spots in every city.</h1>
+    <img class="skyline" src="skyline.svg" alt="" />
+  </section>
+  <section class="login-form-side">
+    <form [formRoot]="loginForm">
+      <h2>Welcome back</h2>
+      <p class="intro">Log in to manage your cities and points of interest.</p>
+
+      @for (error of loginForm().errors(); track error.kind) {
+        <p class="alert" role="alert">{{ error.message }}</p>
       }
-    }
-  </label>
 
-  <label>
-    Password
-    <input type="password" [formField]="loginForm.password" autocomplete="current-password" />
-    @if (loginForm.password().touched() && loginForm.password().invalid()) {
-      @for (error of loginForm.password().errors(); track error.kind) {
-        <small>{{ error.message }}</small>
-      }
-    }
-  </label>
+      <div class="fields">
+        <label class="label">
+          Username
+          <input class="input" [formField]="loginForm.userName" autocomplete="username" />
+          @if (loginForm.userName().touched() && loginForm.userName().invalid()) {
+            @for (error of loginForm.userName().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+        </label>
 
-  @for (error of loginForm().errors(); track error.kind) {
-    <p role="alert">{{ error.message }}</p>
-  }
+        <label class="label">
+          Password
+          <input
+            class="input"
+            type="password"
+            [formField]="loginForm.password"
+            autocomplete="current-password"
+          />
+          @if (loginForm.password().touched() && loginForm.password().invalid()) {
+            @for (error of loginForm.password().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+        </label>
 
-  <button type="submit" [disabled]="loginForm().submitting()">
-    @if (loginForm().submitting()) {
-      Logging in...
-    } @else {
-      Login
-    }
-  </button>
+        <button
+          class="btn btn-primary btn-block"
+          type="submit"
+          [disabled]="loginForm().submitting()"
+        >
+          @if (loginForm().submitting()) {
+            Logging in...
+          } @else {
+            Login
+          }
+        </button>
+      </div>
 
-  <p>No account yet? <a routerLink="/register">Register</a></p>
-</form>
+      <p class="switch">No account yet? <a routerLink="/register">Register</a></p>
+    </form>
+  </section>
+</div>

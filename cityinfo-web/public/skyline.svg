@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice">
+  <circle cx="320" cy="90" r="26" fill="#F4E9D2"/>
+  <g fill="#8FB0BF"><rect x="14" y="130" width="40" height="110"/><rect x="250" y="120" width="50" height="120"/><rect x="330" y="150" width="50" height="90"/></g>
+  <g fill="#4F7283"><rect x="56" y="100" width="46" height="140"/><rect x="104" y="140" width="40" height="100"/><rect x="160" y="120" width="64" height="120"/><rect x="170" y="95" width="44" height="25"/><rect x="180" y="75" width="24" height="20"/><rect x="190" y="45" width="4" height="30"/><rect x="300" y="135" width="36" height="105"/></g>
+  <g fill="#35566A"><rect x="0" y="190" width="70" height="50"/><rect x="110" y="180" width="60" height="60"/><rect x="230" y="175" width="80" height="65"/><rect x="330" y="195" width="70" height="45"/></g>
+</svg>
