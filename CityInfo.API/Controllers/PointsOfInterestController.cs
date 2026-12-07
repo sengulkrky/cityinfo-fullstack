@@ -78,6 +78,7 @@ public class PointsOfInterestController(ILogger<PointsOfInterestController> logg
             result.PointOfInterest);
     }
 
+    [Authorize(Roles = "Admin")]
     [HttpDelete("{pointOfInterestId}")]
     public async Task<ActionResult> DeletePointOfInterest(int cityId,
         int pointOfInterestId,

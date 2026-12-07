@@ -70,7 +70,8 @@ public class UserService(IUserRepository userRepository,
         {
             new("sub", user.Id.ToString()),
             new("given_name", user.FirstName),
-            new("family_name", user.LastName)
+            new("family_name", user.LastName),
+            new(ClaimTypes.Role, user.Role)
         };
 
         var securityKey = new SymmetricSecurityKey(

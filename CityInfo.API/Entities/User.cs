@@ -26,4 +26,8 @@ public class User
     // geen MaxLength: de lengte bepaalt de hasher (~84 tekens), niet de gebruiker
     [Required]
     public string PasswordHash { get; set; } = string.Empty;
+
+    [Required]
+    [MaxLength(20)]
+    public string Role { get; set; } = "User";
 }
