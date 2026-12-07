@@ -157,11 +157,13 @@ builder.Services.AddAuthentication("Bearer")
         {
             ValidateIssuer = true,
             ValidateAudience = true,
+            ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
             ValidIssuer = builder.Configuration["Authentication:Issuer"],
             ValidAudience = builder.Configuration["Authentication:Audience"],
             IssuerSigningKey = new SymmetricSecurityKey(
-               Convert.FromBase64String(builder.Configuration["Authentication:SecretForKey"]!))
+               Convert.FromBase64String(builder.Configuration["Authentication:SecretForKey"]
+                ?? throw new InvalidOperationException("Authentication:SecretForKey is missing from configuration.")))
 
         };
     });

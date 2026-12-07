@@ -2,10 +2,16 @@ using AutoMapper;
 using CityInfo.API.Entities;
 using CityInfo.API.Models;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.IdentityModel.Tokens;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
 
 namespace CityInfo.API.Services;
 
-public class UserService(IUserRepository userRepository, IPasswordHasher<User> passwordHasher, IMapper mapper) : IUserService
+public class UserService(IUserRepository userRepository, 
+    IPasswordHasher<User> passwordHasher, 
+    IMapper mapper,
+    IConfiguration configuration) : IUserService
 {
     public async Task<UserRegistrationResult> RegisterAsync(UserForRegistrationDto userForRegistration, CancellationToken cancellationToken)
     {
@@ -35,7 +41,7 @@ public class UserService(IUserRepository userRepository, IPasswordHasher<User> p
         return UserRegistrationResult.Successful(userToReturn);
     }
 
-    public async Task<UserDto?> ValidateCredentialsAsync(AuthenticationRequestDto credentials, CancellationToken cancellationToken)
+    public async Task<AuthenticationResponseDto?> LoginAsync(AuthenticationRequestDto credentials, CancellationToken cancellationToken)
     {
         // 1. haal user op
         var user = await userRepository.GetUserByUserNameAsync(credentials.UserName, cancellationToken);
@@ -46,7 +52,7 @@ public class UserService(IUserRepository userRepository, IPasswordHasher<User> p
             return null;
         }
 
-        // 3. verifier wachtwoord
+        // 3. verifieer wachtwoord
         var result = passwordHasher.VerifyHashedPassword(user, user.PasswordHash, credentials.Password);
 
         if (result == PasswordVerificationResult.Failed)
@@ -54,7 +60,33 @@ public class UserService(IUserRepository userRepository, IPasswordHasher<User> p
             return null;
         }
 
-        // 4. mappen naar UserDto
-        return mapper.Map<UserDto>(user);
+        // 4. token maken en teruggeven
+        return new AuthenticationResponseDto { Token = GenerateToken(user) };
+    }
+
+    private string GenerateToken(User user)
+    {
+        var claimsForToken = new List<Claim>
+        {
+            new("sub", user.Id.ToString()),
+            new("given_name", user.FirstName),
+            new("family_name", user.LastName)
+        };
+
+        var securityKey = new SymmetricSecurityKey(
+            Convert.FromBase64String(configuration["Authentication:SecretForKey"]
+                ?? throw new InvalidOperationException("Authentication:SecretForKey is missing from configuration.")));
+
+        var signingCredentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
+
+        var jwtSecurityToken = new JwtSecurityToken(
+            configuration["Authentication:Issuer"],
+            configuration["Authentication:Audience"],
+            claimsForToken,
+            DateTime.UtcNow,
+            DateTime.UtcNow.AddHours(1),
+            signingCredentials);
+
+        return new JwtSecurityTokenHandler().WriteToken(jwtSecurityToken);
     }
 }
