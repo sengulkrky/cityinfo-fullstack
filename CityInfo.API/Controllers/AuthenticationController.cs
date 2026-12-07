@@ -28,9 +28,11 @@ public class AuthenticationController(IUserService userService) : ControllerBase
 
         if (!result.Success)
         {
-            return Conflict(new { error = result.ErrorMessage });
+            return Problem(
+                title: result.ErrorMessage,
+                statusCode: StatusCodes.Status409Conflict);
         }
 
-        return Created("", result.User);
+        return Ok(result.User);
     }
 }

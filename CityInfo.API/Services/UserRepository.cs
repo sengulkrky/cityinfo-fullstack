@@ -30,8 +30,8 @@ public class UserRepository(CityInfoContext context) : IUserRepository
         context.Users.Add(user);
     }
 
-    public async Task<bool> SaveChangesAsync(CancellationToken cancellationToken)
+    public async Task SaveChangesAsync(CancellationToken cancellationToken)
     {
-        return (await context.SaveChangesAsync(cancellationToken) >= 0);
+        await context.SaveChangesAsync(cancellationToken);
     }
 }

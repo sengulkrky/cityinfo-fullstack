@@ -7,7 +7,7 @@ public interface ICityInfoRepository
 {
     Task<IEnumerable<City>> GetCitiesAsync(CancellationToken cancellationToken);
     Task<IEnumerable<City>> GetCitiesReadOnlyAsync(CancellationToken cancellationToken);
-    Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name, 
+    Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
         string? searchQuery,
         int pageNumber,
         int pageSize,
@@ -15,7 +15,7 @@ public interface ICityInfoRepository
 
     Task<bool> CityExistsAsync(int cityId,
         CancellationToken cancellationToken);
-    Task<City?> GetCityAsync(int cityId, 
+    Task<City?> GetCityAsync(int cityId,
         bool includePointsOfInterest,
         CancellationToken cancellationToken);
     Task<IEnumerable<PointOfInterest>> GetPointsOfInterestForCityAsync(int cityId,
@@ -27,12 +27,11 @@ public interface ICityInfoRepository
         PointOfInterest pointOfInterest,
         CancellationToken cancellationToken);
     void DeletePointOfInterest(PointOfInterest pointOfInterest);
-    Task<int> UpdatePointsOfInterestDescriptionForCityAsync(int cityId, 
+    Task<int> UpdatePointsOfInterestDescriptionForCityAsync(int cityId,
         string newDescription,
         CancellationToken cancellationToken);
     Task<int> DeleteAllPointsOfInterestForCityAsync(int cityId,
         CancellationToken cancellationToken);
 
-    Task<bool> SaveChangesAsync(CancellationToken cancellation);
-
+    Task SaveChangesAsync(CancellationToken cancellationToken);
 }

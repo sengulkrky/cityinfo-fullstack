@@ -135,8 +135,8 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
     }
 
     // pas hier gaan alle wijzigingen naar de database
-    public async Task<bool> SaveChangesAsync(CancellationToken cancellationToken)
+    public async Task SaveChangesAsync(CancellationToken cancellationToken)
     {
-        return (await context.SaveChangesAsync(cancellationToken) >= 0);
+        await context.SaveChangesAsync(cancellationToken);
     }
 }
