@@ -3,9 +3,7 @@ using CityInfo.API.Models;
 
 namespace CityInfo.API.Services;
 
-public class PointOfInterestService(ICityInfoRepository repository,
-    IMapper mapper,
-    IMailService mailService) : IPointOfInterestService
+public class PointOfInterestService(ICityInfoRepository repository, IMapper mapper) : IPointOfInterestService
 {
     public async Task<PointOfInterestCreationResult> CreatePointOfInterestAsync(int cityId, 
         PointOfInterestForCreationDto pointOfInterest, 
@@ -41,21 +39,8 @@ public class PointOfInterestService(ICityInfoRepository repository,
         // opslaan
         await repository.SaveChangesAsync(cancellationToken);
 
-        // mail sturen
-        await SendCreationNotificationsAsync(cityId, 
-            pointOfInterestEntity);
-
         // successful(dto) teruggeven
         var resultDto = mapper.Map<PointOfInterestDto>(pointOfInterestEntity);
         return PointOfInterestCreationResult.Successful(resultDto);
-    }
-
-    private async Task SendCreationNotificationsAsync(int cityId,
-        Entities.PointOfInterest pointOfInterest)
-    {
-        // Send email notification to subscribers
-        var subject = "New Point of Interest Added";
-        var message = $"A new point of interest '{pointOfInterest.Name}' has been added to city {cityId}.";
-        mailService.Send(subject, message);
     }
 }

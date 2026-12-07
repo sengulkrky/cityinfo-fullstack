@@ -1,5 +1,4 @@
-﻿using Asp.Versioning;
-using AutoMapper;
+﻿using AutoMapper;
 using CityInfo.API.Models;
 using CityInfo.API.Services;
 using Microsoft.AspNetCore.Authorization;
@@ -9,9 +8,7 @@ using System.Text.Json;
 namespace CityInfo.API.Controllers;
 
 [ApiController]
-[Route("api/v{version:apiVersion}/cities")]
-[ApiVersion(1)]
-[ApiVersion(2)]
+[Route("api/cities")]
 [Authorize]
 public class CitiesController(ICityInfoRepository cityInfoRepository, 
     IMapper mapper) : ControllerBase

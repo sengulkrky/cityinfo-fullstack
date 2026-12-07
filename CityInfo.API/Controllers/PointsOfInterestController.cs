@@ -1,19 +1,15 @@
-﻿using Asp.Versioning;
-using AutoMapper;
+﻿using AutoMapper;
 using CityInfo.API.Models;
 using CityInfo.API.Services;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.JsonPatch.SystemTextJson;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CityInfo.API.Controllers;
 
-[Route("api/v{version:apiVersion}/cities/{cityId}/pointsofinterest")]
-[ApiVersion(2)]
+[Route("api/cities/{cityId}/pointsofinterest")]
 [ApiController]
 [Authorize]
 public class PointsOfInterestController(ILogger<PointsOfInterestController> logger,
-    IMailService mailService,
     ICityInfoRepository cityInfoRepository,
     IMapper mapper,
     IPointOfInterestService pointOfInterestService) : ControllerBase
@@ -103,9 +99,6 @@ public class PointsOfInterestController(ILogger<PointsOfInterestController> logg
         cityInfoRepository.DeletePointOfInterest(pointOfInterestEntity);
         await cityInfoRepository.SaveChangesAsync(cancellationToken);
 
-        mailService.Send("Point of interest deleted.",
-            $"Point of interest {pointOfInterestEntity.Name} with id {pointOfInterestEntity.Id} was deleted.");
-
         return NoContent();
     }
 
@@ -137,69 +130,5 @@ public class PointsOfInterestController(ILogger<PointsOfInterestController> logg
         await cityInfoRepository.SaveChangesAsync(cancellationToken);
 
         return NoContent();
-    }
-
-    [HttpPatch("{pointOfInterestId}")]
-    public async Task<ActionResult> PartiallyUpdatePointOfInterest(int cityId,
-        int pointOfInterestId,
-        JsonPatchDocument<PointOfInterestForUpdateDto> patchDocument,
-        CancellationToken cancellationToken = default)
-    {
-        if (!await cityInfoRepository.CityExistsAsync(cityId,
-            cancellationToken))
-        {
-            return NotFound();
-        }
-
-        var pointOfInterestEntity = await cityInfoRepository
-            .GetPointOfInterestForCityAsync(cityId,
-                pointOfInterestId,
-                cancellationToken);
-
-        if (pointOfInterestEntity == null)
-        {
-            return NotFound();
-        }
-
-        var pointOfInterestToPatch = mapper
-            .Map<PointOfInterestForUpdateDto>(pointOfInterestEntity);
-
-        patchDocument.ApplyTo(pointOfInterestToPatch, jsonPatchError =>
-            {
-                var key = jsonPatchError.AffectedObject.GetType().Name;
-                ModelState.AddModelError(key, jsonPatchError.ErrorMessage);
-            });
-
-        if (!ModelState.IsValid)
-        {
-            return BadRequest(ModelState);
-        }
-
-        if (!TryValidateModel(pointOfInterestToPatch))
-        {
-            return BadRequest(ModelState);
-        }
-
-        mapper.Map(pointOfInterestToPatch, pointOfInterestEntity);
-        await cityInfoRepository.SaveChangesAsync(cancellationToken);
-        return NoContent();
-    }
-
-    [HttpPut("bulk")]
-    public async Task<ActionResult> BulkUpdatePointsOfInterestDescription(int cityId,
-        PointsOfInterestBulkUpdateDto pointsOfInterestBulkUpdateDto,
-        CancellationToken cancellationToken = default)
-    {
-        if (!await cityInfoRepository.CityExistsAsync(cityId,
-            cancellationToken))
-        {
-            return NotFound();
-        }
-        var affectedRows = await cityInfoRepository
-            .UpdatePointsOfInterestDescriptionForCityAsync(cityId,
-                pointsOfInterestBulkUpdateDto.NewDescription,
-                cancellationToken);
-
-        return Ok(new { UpdatedCount = affectedRows });
     }
 }

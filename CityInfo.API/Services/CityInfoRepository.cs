@@ -7,18 +7,6 @@ namespace CityInfo.API.Services;
 
 public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
 {
-    public async Task<IEnumerable<City>> GetCitiesAsync(CancellationToken cancellationToken)
-    {
-        return await context.Cities.OrderBy(c => c.Name)
-            .ToListAsync(cancellationToken);
-    }
-
-    public async Task<IEnumerable<City>> GetCitiesReadOnlyAsync(CancellationToken cancellationToken)
-    {
-        return await context.Cities.AsNoTracking()
-            .OrderBy(c => c.Name).ToListAsync(cancellationToken);
-    }
-
     public async Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
         string? searchQuery,
         int pageNumber, 
@@ -106,32 +94,6 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
     public void DeletePointOfInterest(PointOfInterest pointOfInterest)
     {
         context.PointsOfInterest.Remove(pointOfInterest);
-    }
-
-    public async Task<int> UpdatePointsOfInterestDescriptionForCityAsync(int cityId, 
-        string newDescription,
-        CancellationToken cancellationToken)
-    {
-        return await context.PointsOfInterest
-            .Where(p => p.CityId == cityId)
-            .ExecuteUpdateAsync(setters => setters
-                .SetProperty(p => p.Description, newDescription), 
-                cancellationToken);
-
-        // UPDATE PointsOfInterest
-        // SET Description = 'newDescription'
-        // WHERE CityId = cityId
-    }
-
-    public async Task<int> DeleteAllPointsOfInterestForCityAsync(int cityId,
-        CancellationToken cancellationToken)
-    {
-        return await context.PointsOfInterest
-            .Where(p => p.CityId == cityId)
-            .ExecuteDeleteAsync(cancellationToken);
-
-        // DELETE FROM PointsOfInterest
-        // WHERE CityId = cityId
     }
 
     // pas hier gaan alle wijzigingen naar de database

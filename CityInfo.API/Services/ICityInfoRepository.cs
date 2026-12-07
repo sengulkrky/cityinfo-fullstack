@@ -5,8 +5,6 @@ namespace CityInfo.API.Services;
 
 public interface ICityInfoRepository
 {
-    Task<IEnumerable<City>> GetCitiesAsync(CancellationToken cancellationToken);
-    Task<IEnumerable<City>> GetCitiesReadOnlyAsync(CancellationToken cancellationToken);
     Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
         string? searchQuery,
         int pageNumber,
@@ -27,11 +25,6 @@ public interface ICityInfoRepository
         PointOfInterest pointOfInterest,
         CancellationToken cancellationToken);
     void DeletePointOfInterest(PointOfInterest pointOfInterest);
-    Task<int> UpdatePointsOfInterestDescriptionForCityAsync(int cityId,
-        string newDescription,
-        CancellationToken cancellationToken);
-    Task<int> DeleteAllPointsOfInterestForCityAsync(int cityId,
-        CancellationToken cancellationToken);
 
     Task SaveChangesAsync(CancellationToken cancellationToken);
 }

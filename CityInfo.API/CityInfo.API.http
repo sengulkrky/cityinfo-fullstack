@@ -11,6 +11,6 @@ Content-Type: application/json
 }
 
 ### Get all cities, with token from previous response
-GET {{baseUrl}}/api/v2/cities
+GET {{baseUrl}}/api/cities
 Accept: application/json
 Authorization: Bearer {{tokenRequest.response.body.$.token}}
