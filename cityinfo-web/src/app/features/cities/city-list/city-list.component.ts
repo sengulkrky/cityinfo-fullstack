@@ -12,12 +12,14 @@ import { RouterLink } from '@angular/router';
 export class CityListComponent {
   private readonly cityService = inject(CityService);
 
+  private readonly pageSize = 12;
+
   protected readonly searchQuery = signal('');
   protected readonly pageNumber = signal(1);
 
   protected readonly citiesResource = rxResource({
     params: () => ({ search: this.searchQuery(), page: this.pageNumber() }),
-    stream: ({ params }) => this.cityService.getCities(params.search, params.page),
+    stream: ({ params }) => this.cityService.getCities(params.search, params.page, this.pageSize),
   });
 
   protected readonly pagination = computed(() =>
