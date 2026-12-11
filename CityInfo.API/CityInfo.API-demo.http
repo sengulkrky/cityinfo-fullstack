@@ -111,6 +111,57 @@ GET {{baseUrl}}/api/cities/999
 Accept: application/json
 Authorization: Bearer {{loginRequest.response.body.$.token}}
 
+### Create city -> 201 + Location header
+POST {{baseUrl}}/api/cities
+Content-Type: application/json
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
+{
+  "name": "Brussels",
+  "description": "The one with the Atomium."
+}
+
+### Create city with existing name (other casing) -> 409
+POST {{baseUrl}}/api/cities
+Content-Type: application/json
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
+{
+  "name": "  antwerp "
+}
+
+### Update city -> 204
+PUT {{baseUrl}}/api/cities/{{cityId}}
+Content-Type: application/json
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
+{
+  "name": "Antwerp",
+  "description": "Updated description."
+}
+
+### Update to a name of ANOTHER city -> 409
+PUT {{baseUrl}}/api/cities/{{cityId}}
+Content-Type: application/json
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
+{
+  "name": "Paris"
+}
+
+### Update city that doesn't exist -> 404
+PUT {{baseUrl}}/api/cities/999
+Content-Type: application/json
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
+{
+  "name": "Nowhere"
+}
+
+### Delete city -> 204 as Admin (POIs are deleted too), 403 as normal user
+DELETE {{baseUrl}}/api/cities/4
+Authorization: Bearer {{loginRequest.response.body.$.token}}
+
 
 ### -----------------------------------------------------
 ### 2. POINTS OF INTEREST

@@ -8,5 +8,7 @@ public class CityProfile : Profile
     {
         CreateMap<Entities.City, Models.CityWithoutPointsOfInterestDto>();
         CreateMap<Entities.City, Models.CityDto>();
+        CreateMap<Models.CityForCreationDto, Entities.City>();
+        CreateMap<Models.CityForUpdateDto, Entities.City>();
     }
 }

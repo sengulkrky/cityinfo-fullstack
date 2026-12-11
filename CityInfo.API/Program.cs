@@ -67,6 +67,7 @@ builder.Services.AddScoped<ICityInfoRepository, CityInfoRepository>();
 builder.Services.AddScoped<IPointOfInterestService, PointOfInterestService>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<ICityService, CityService>();
 
 // stateless → één instantie voor de hele app
 builder.Services.AddSingleton<IPasswordHasher<User>, PasswordHasher<User>>();
