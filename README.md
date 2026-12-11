@@ -10,9 +10,12 @@ The API is based on the Pluralsight course **"Getting Started with ASP.NET Core 
 - Real user registration and login instead of a hard-coded demo user
 - `User` entity with a unique username + EF Core migration
 - Passwords hashed with ASP.NET Core `PasswordHasher<User>`
-- `UserService` and `UserRepository` (business logic separated from data access)
-- Normalized usernames (case-insensitive) with `409 Conflict` on duplicates
+- `UserService` and `UserRepository` (business logic separated from data access); the JWT is generated in the service, the controller only handles HTTP
+- Normalized usernames (case-insensitive) with `409 Conflict` (ProblemDetails) on duplicates
+- Role-based authorization: users get the role `User` by default, only an `Admin` can delete points of interest (`401` vs `403`)
+- JWT signing key stored in user secrets instead of in the repo
 - CORS policy for the Angular client
+- Removed the course demo code that this app doesn't use (API versioning, file download/upload, JSON Patch, bulk update, mail service, Azure deployment setup)
 
 **Front-end (Angular 22)**
 - Login and registration forms with signal forms and validation
@@ -36,7 +39,7 @@ The API is based on the Pluralsight course **"Getting Started with ASP.NET Core 
 | .NET 10, ASP.NET Core Web API | Angular 22, TypeScript |
 | Entity Framework Core + SQLite | Signal forms, standalone components |
 | JWT authentication | Resource API (`httpResource`, `rxResource`), signals |
-| API versioning, AutoMapper | HttpClient, interceptors, guards |
+| Role-based authorization, AutoMapper | HttpClient, interceptors, guards |
 | Serilog, OpenAPI + Scalar | |
 
 ## Running locally
@@ -74,8 +77,15 @@ ng serve
 
 Open `http://localhost:4200`, register a user and log in. Open a city to add, edit or delete its points of interest.
 
+### 3. Making a user admin (optional)
+New users get the role `User`. Deleting a point of interest requires the role `Admin`:
+
+1. Stop the API.
+2. Open `CityInfo.API/CityInfo.db` in DB Browser for SQLite and set `Role` to `Admin` for your user (table `Users`), then *Write Changes*.
+3. Start the API and **log in again**: the role is stored inside the JWT, so an old token still has the old role.
+
 ### Testing with .http files
-`CityInfo.API/CityInfo.API-demo.http` contains requests for registration, login and all endpoints (usable in Visual Studio, or in VS Code with the REST Client extension).
+`CityInfo.API/CityInfo.API-demo.http` contains requests for registration, login and all endpoints, including the expected status codes (usable in Visual Studio, or in VS Code with the REST Client extension).
 
 ## Project structure
 
