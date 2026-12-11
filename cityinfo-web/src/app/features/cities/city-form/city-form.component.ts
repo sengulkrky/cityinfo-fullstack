@@ -11,11 +11,13 @@ import {
   schema,
   validate,
 } from '@angular/forms/signals';
-import { CityRequest } from '../../../models/city.model';
+import { CityRequest, CONTINENTS } from '../../../models/city.model';
 import { firstValueFrom } from 'rxjs';
 
 interface CityFormModel {
   name: string;
+  country: string;
+  continent: string;
   description: string;
 }
 
@@ -33,6 +35,7 @@ export class CityFormComponent {
     transform: (value: string | undefined) => (value ? Number(value) : undefined),
   });
 
+  protected readonly continents = CONTINENTS;
   protected readonly isEdit = computed(() => this.id() !== undefined);
   protected readonly cityResource = this.cityService.getCity(() => this.id());
 
@@ -59,6 +62,8 @@ export class CityFormComponent {
     const city = this.cityResource.hasValue() ? this.cityResource.value() : undefined;
     return {
       name: city?.name ?? '',
+      country: city?.country ?? '',
+      continent: city?.continent ?? '',
       description: city?.description ?? '',
     };
   });
@@ -74,6 +79,18 @@ export class CityFormComponent {
         return undefined;
       });
       maxLength(schema.name, 50, { message: 'Name can be at most 50 characters.' });
+
+      required(schema.country, { message: 'Country is required.' });
+      validate(schema.country, ({ value }) => {
+        if (value() !== '' && value().trim() === '') {
+          return { kind: 'whitespace', message: 'Country cannot be only spaces.' };
+        }
+        return undefined;
+      });
+      maxLength(schema.country, 60, { message: 'Country can be at most 60 characters.' });
+
+      required(schema.continent, { message: 'Choose a continent.' });
+
       maxLength(schema.description, 200, { message: 'Description can be at most 200 characters.' });
     },
     {
@@ -83,6 +100,8 @@ export class CityFormComponent {
 
           const request: CityRequest = {
             name: value.name.trim(),
+            country: value.country.trim(),
+            continent: value.continent,
             description: value.description.trim() || null,
           };
 

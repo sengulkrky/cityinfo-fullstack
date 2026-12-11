@@ -21,6 +21,7 @@
 
     <div class="city-header">
       <div class="city-intro">
+        <span class="city-location">{{ city.country }} · {{ city.continent }}</span>
         <h1>{{ city.name }}</h1>
         @if (city.description) {
           <p>{{ city.description }}</p>

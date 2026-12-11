@@ -68,6 +68,40 @@
         </label>
 
         <label class="label">
+          <span>
+            Country
+            <span class="required-mark" aria-hidden="true">*</span>
+            <span class="required-text">(required)</span>
+          </span>
+          <input class="input" [formField]="cityForm.country" />
+          @if (cityForm.country().touched() && cityForm.country().invalid()) {
+            @for (error of cityForm.country().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+          <small class="char-count">{{ cityForm.country().value().length }}/60</small>
+        </label>
+
+        <label class="label">
+          <span>
+            Continent
+            <span class="required-mark" aria-hidden="true">*</span>
+            <span class="required-text">(required)</span>
+          </span>
+          <select class="input" [formField]="cityForm.continent">
+            <option value="" disabled>Choose a continent</option>
+            @for (continent of continents; track continent) {
+              <option [value]="continent">{{ continent }}</option>
+            }
+          </select>
+          @if (cityForm.continent().touched() && cityForm.continent().invalid()) {
+            @for (error of cityForm.continent().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+        </label>
+
+        <label class="label">
           Description
           <textarea class="input" [formField]="cityForm.description"></textarea>
           @if (cityForm.description().touched() && cityForm.description().invalid()) {

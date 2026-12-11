@@ -59,6 +59,7 @@
         @for (city of items; track city.id) {
           <li>
             <a class="card card-link city-card" [routerLink]="['/cities', city.id]">
+              <span class="city-location">{{ city.country }} · {{ city.continent }}</span>
               <h2>{{ city.name }}</h2>
               @if (city.description) {
                 <p>{{ city.description }}</p>

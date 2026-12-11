@@ -34,6 +34,14 @@
   margin: 32px 0 0;
 }
 
+.city-location {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
 .city-card {
   padding: 20px;
   display: flex;
