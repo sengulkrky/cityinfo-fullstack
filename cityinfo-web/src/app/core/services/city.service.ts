@@ -31,11 +31,17 @@ export class CityService {
       );
   }
 
-  getCity(id: () => number): HttpResourceRef<City | undefined> {
-    return httpResource<City>(() => ({
-      url: `${this.baseUrl}/${id()}`,
-      params: { includePointsOfInterest: true },
-    }));
+  getCity(id: () => number | undefined): HttpResourceRef<City | undefined> {
+    return httpResource<City>(() => {
+      const cityId = id();
+      if (cityId === undefined) {
+        return undefined;
+      }
+      return {
+        url: `${this.baseUrl}/${cityId}`,
+        params: { includePointsOfInterest: true },
+      };
+    });
   }
 
   createCity(request: CityRequest): Observable<CityWithoutPointsOfInterest> {

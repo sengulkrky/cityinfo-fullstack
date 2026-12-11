@@ -1,12 +1,9 @@
-h1 {
-  font-size: 40px;
-  line-height: 1.15;
-}
-
-.intro {
-  margin-top: 8px;
-  color: var(--color-text-muted);
-  max-width: 560px;
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
 }
 
 .search {

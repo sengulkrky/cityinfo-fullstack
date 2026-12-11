@@ -1,0 +1,19 @@
+.city-form {
+  max-width: 720px;
+  margin-top: 8px;
+  padding: 32px;
+}
+
+.city-form h1 {
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.city-form .fields {
+  margin-top: 28px;
+  gap: 24px;
+}
+
+.city-form .alert {
+  margin-top: 24px;
+}

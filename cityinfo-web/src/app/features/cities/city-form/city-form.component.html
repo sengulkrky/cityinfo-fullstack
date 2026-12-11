@@ -1,0 +1,98 @@
+<div class="container page">
+  <a class="back-link" [routerLink]="backLink()">
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M19 12H5M12 19l-7-7 7-7" />
+    </svg>
+    @if (isEdit()) {
+      Back to city
+    } @else {
+      All cities
+    }
+  </a>
+
+  @if (cityResource.isLoading()) {
+    <p class="loading" role="status">Loading city…</p>
+  } @else if (cityResource.error()) {
+    <div class="card empty-state empty-state-error" role="alert">
+      <span class="empty-icon">
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
+          <path d="M12 9v4M12 17h.01" />
+        </svg>
+      </span>
+      <h2>{{ errorMessage() }}</h2>
+      <a class="btn" routerLink="/cities">Back to all cities</a>
+    </div>
+  } @else {
+    <form class="card city-form" [formRoot]="cityForm">
+      @if (isEdit()) {
+        <h1>Edit city</h1>
+      } @else {
+        <h1>New city</h1>
+      }
+
+      <div class="fields">
+        <label class="label">
+          <span>
+            Name
+            <span class="required-mark" aria-hidden="true">*</span>
+            <span class="required-text">(required)</span>
+          </span>
+          <input class="input" [formField]="cityForm.name" />
+          @if (cityForm.name().touched() && cityForm.name().invalid()) {
+            @for (error of cityForm.name().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+          <small class="char-count">{{ cityForm.name().value().length }}/50</small>
+        </label>
+
+        <label class="label">
+          Description
+          <textarea class="input" [formField]="cityForm.description"></textarea>
+          @if (cityForm.description().touched() && cityForm.description().invalid()) {
+            @for (error of cityForm.description().errors(); track error.kind) {
+              <small class="field-error">{{ error.message }}</small>
+            }
+          }
+          <small class="char-count">{{ cityForm.description().value().length }}/200</small>
+        </label>
+      </div>
+
+      @for (error of cityForm().errors(); track error.kind) {
+        <p class="alert" role="alert">{{ error.message }}</p>
+      }
+
+      <div class="form-actions">
+        <a class="btn" [routerLink]="backLink()">Cancel</a>
+        <button class="btn btn-primary" type="submit" [disabled]="cityForm().submitting()">
+          @if (cityForm().submitting()) {
+            Saving...
+          } @else {
+            Save
+          }
+        </button>
+      </div>
+    </form>
+  }
+</div>

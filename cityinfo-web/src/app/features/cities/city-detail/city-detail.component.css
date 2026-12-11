@@ -7,6 +7,12 @@
   gap: 24px;
 }
 
+.city-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .city-intro {
   flex: 1 1 360px;
   min-width: 0;
