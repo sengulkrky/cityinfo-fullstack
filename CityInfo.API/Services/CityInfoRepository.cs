@@ -7,6 +7,8 @@ namespace CityInfo.API.Services;
 
 public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
 {
+    // ---------- Cities ----------
+
     public async Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
         string? searchQuery,
         int pageNumber, 
@@ -46,6 +48,7 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
         return (collectionToReturn, paginationMetadata);
     }
 
+    // geen AsNoTracking: PUT en DELETE wijzigen deze entiteit
     public async Task<City?> GetCityAsync(int cityId, 
         bool includePointsOfInterest, 
         CancellationToken cancellationToken)
@@ -67,6 +70,39 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
             cancellationToken);
     }
 
+    // excludeCityId: bij PUT de eigen stad niet meetellen (null bij POST)
+    public async Task<bool> CityNameExistsAsync(string cityName,
+        int? excludeCityId,
+        CancellationToken cancellationToken)
+    {
+        var normalizedName = cityName.Trim().ToLower();
+
+        return await context.Cities
+            .AnyAsync(c => c.Name.ToLower() == normalizedName
+                && c.Id != excludeCityId,
+                cancellationToken);
+    }
+
+    // geen async: Add/Remove doen geen database-call, alleen de change tracker
+    public void AddCity(City city)
+    {
+        context.Cities.Add(city);
+    }
+
+    public void DeleteCity(City city)
+    {
+        context.Cities.Remove(city);
+    }
+
+    // ---------- Points of interest ----------
+
+    public async Task<IEnumerable<PointOfInterest>> GetPointsOfInterestForCityAsync(int cityId,
+        CancellationToken cancellationToken)
+    {
+        return await context.PointsOfInterest
+            .Where(p => p.CityId == cityId).ToListAsync(cancellationToken);
+    }
+
     public async Task<PointOfInterest?> GetPointOfInterestForCityAsync(int cityId, 
         int pointOfInterestId,
         CancellationToken cancellationToken)
@@ -74,13 +110,6 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
         return await context.PointsOfInterest
             .Where(p => p.CityId == cityId && p.Id == pointOfInterestId)
             .FirstOrDefaultAsync(cancellationToken);
-    }
-
-    public async Task<IEnumerable<PointOfInterest>> GetPointsOfInterestForCityAsync(int cityId,
-        CancellationToken cancellationToken)
-    {
-        return await context.PointsOfInterest
-            .Where(p => p.CityId == cityId).ToListAsync(cancellationToken);
     }
 
     public async Task AddPointOfInterestForCityAsync(int cityId,
@@ -95,6 +124,8 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
     {
         context.PointsOfInterest.Remove(pointOfInterest);
     }
+
+    // ---------- Opslaan ----------
 
     // pas hier gaan alle wijzigingen naar de database
     public async Task SaveChangesAsync(CancellationToken cancellationToken)
