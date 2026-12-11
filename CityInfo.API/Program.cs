@@ -106,6 +106,12 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<CityInfoContext>();
+    await CityInfoSeeder.SeedAsync(context);
+}
+
 if (app.Environment.IsDevelopment())
 {
     // API-documentatie alleen lokaal

@@ -1,0 +1,3322 @@
+[
+  {
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "description": "Capital of the UAE, built on an island in the Persian Gulf.",
+    "pointsOfInterest": [
+      {
+        "name": "Sheikh Zayed Grand Mosque",
+        "description": "Huge white mosque with 82 domes."
+      },
+      {
+        "name": "Louvre Abu Dhabi",
+        "description": "Art museum under a large, perforated dome."
+      }
+    ]
+  },
+  {
+    "name": "Abuja",
+    "country": "Nigeria",
+    "continent": "Africa",
+    "description": "Planned capital in the centre of Nigeria, capital since 1991.",
+    "pointsOfInterest": [
+      {
+        "name": "Aso Rock",
+        "description": "Huge granite outcrop that towers above the city."
+      },
+      {
+        "name": "Abuja National Mosque",
+        "description": "Golden-domed mosque with four minarets."
+      }
+    ]
+  },
+  {
+    "name": "Accra",
+    "country": "Ghana",
+    "continent": "Africa",
+    "description": "Lively coastal capital and cultural centre of West Africa.",
+    "pointsOfInterest": [
+      {
+        "name": "Kwame Nkrumah Memorial Park",
+        "description": "Mausoleum and museum of Ghana's first president."
+      },
+      {
+        "name": "Independence Square",
+        "description": "Huge square with the Black Star Gate, built for independence in 1957."
+      },
+      {
+        "name": "Jamestown Lighthouse",
+        "description": "Old lighthouse in a historic fishing district."
+      }
+    ]
+  },
+  {
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "continent": "Africa",
+    "description": "High-altitude capital and seat of the African Union.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum of Ethiopia",
+        "description": "Museum famous for the fossil skeleton of 'Lucy'."
+      },
+      {
+        "name": "Holy Trinity Cathedral",
+        "description": "Ethiopian Orthodox cathedral where Emperor Haile Selassie is buried."
+      },
+      {
+        "name": "Merkato",
+        "description": "One of the largest open-air markets in Africa."
+      }
+    ]
+  },
+  {
+    "name": "Algiers",
+    "country": "Algeria",
+    "continent": "Africa",
+    "description": "Mediterranean port city known as 'Alger la Blanche' for its white buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Casbah of Algiers",
+        "description": "UNESCO-listed old citadel with narrow streets, mosques and Ottoman-era palaces."
+      },
+      {
+        "name": "Notre-Dame d'Afrique",
+        "description": "19th-century basilica on a cliff overlooking the Bay of Algiers."
+      },
+      {
+        "name": "Maqam Echahid",
+        "description": "Martyrs' Memorial built in 1982 to honour those who died in the war of independence."
+      }
+    ]
+  },
+  {
+    "name": "Amman",
+    "country": "Jordan",
+    "continent": "Asia",
+    "description": "Capital built on hills, with Roman ruins in the city centre.",
+    "pointsOfInterest": [
+      {
+        "name": "Amman Citadel",
+        "description": "Hilltop site with Roman, Byzantine and Umayyad ruins."
+      },
+      {
+        "name": "Roman Theatre",
+        "description": "6,000-seat Roman theatre from the 2nd century."
+      }
+    ]
+  },
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "description": "Capital of the Netherlands, known for its canals and bicycles.",
+    "pointsOfInterest": [
+      {
+        "name": "Rijksmuseum",
+        "description": "National museum with works by Rembrandt and Vermeer."
+      },
+      {
+        "name": "Anne Frank House",
+        "description": "Hiding place of Anne Frank during the Second World War."
+      },
+      {
+        "name": "Canal Ring",
+        "description": "UNESCO 17th-century canals with merchant houses."
+      }
+    ]
+  },
+  {
+    "name": "Andorra la Vella",
+    "country": "Andorra",
+    "continent": "Europe",
+    "description": "Highest capital in Europe, in the Pyrenees.",
+    "pointsOfInterest": [
+      {
+        "name": "Casa de la Vall",
+        "description": "Former parliament building from 1580."
+      },
+      {
+        "name": "Caldea",
+        "description": "Large thermal spa complex with a glass tower."
+      }
+    ]
+  },
+  {
+    "name": "Ankara",
+    "country": "Turkey",
+    "continent": "Asia",
+    "description": "Capital of Turkey since 1923, in the centre of Anatolia.",
+    "pointsOfInterest": [
+      {
+        "name": "Anıtkabir",
+        "description": "Mausoleum of Mustafa Kemal Atatürk."
+      },
+      {
+        "name": "Museum of Anatolian Civilizations",
+        "description": "Museum with finds from the Hittites to the Romans."
+      }
+    ]
+  },
+  {
+    "name": "Antananarivo",
+    "country": "Madagascar",
+    "continent": "Africa",
+    "description": "Hilly capital in the highlands of Madagascar, also called 'Tana'.",
+    "pointsOfInterest": [
+      {
+        "name": "Rova of Antananarivo",
+        "description": "Royal palace complex on the highest hill of the city."
+      },
+      {
+        "name": "Lemurs' Park",
+        "description": "Botanical park where lemurs roam freely."
+      }
+    ]
+  },
+  {
+    "name": "Apia",
+    "country": "Samoa",
+    "continent": "Oceania",
+    "description": "Small harbour capital on the island of Upolu.",
+    "pointsOfInterest": [
+      {
+        "name": "Robert Louis Stevenson Museum",
+        "description": "Former home of the author of 'Treasure Island'."
+      },
+      {
+        "name": "Palolo Deep Marine Reserve",
+        "description": "Reef just off the coast, ideal for snorkelling."
+      }
+    ]
+  },
+  {
+    "name": "Ashgabat",
+    "country": "Turkmenistan",
+    "continent": "Asia",
+    "description": "Capital known for its many white marble buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Independence Monument",
+        "description": "Monument and park celebrating independence in 1991."
+      },
+      {
+        "name": "Neutrality Monument",
+        "description": "Tall monument topped with a golden statue."
+      }
+    ]
+  },
+  {
+    "name": "Asmara",
+    "country": "Eritrea",
+    "continent": "Africa",
+    "description": "UNESCO-listed capital famous for its Italian modernist architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Fiat Tagliero Building",
+        "description": "Futurist service station from 1938, shaped like an aeroplane."
+      },
+      {
+        "name": "Asmara Cathedral",
+        "description": "Lombard-Romanesque Catholic church with a tall bell tower."
+      }
+    ]
+  },
+  {
+    "name": "Astana",
+    "country": "Kazakhstan",
+    "continent": "Asia",
+    "description": "Futuristic capital in the steppe of Kazakhstan.",
+    "pointsOfInterest": [
+      {
+        "name": "Bayterek Tower",
+        "description": "Tower with a golden ball symbolising the tree of life."
+      },
+      {
+        "name": "Khan Shatyr",
+        "description": "Giant transparent tent with a shopping centre and indoor beach."
+      }
+    ]
+  },
+  {
+    "name": "Asunción",
+    "country": "Paraguay",
+    "continent": "South America",
+    "description": "One of the oldest cities in South America.",
+    "pointsOfInterest": [
+      {
+        "name": "Palacio de los López",
+        "description": "Presidential palace on the river."
+      },
+      {
+        "name": "National Pantheon of the Heroes",
+        "description": "Monument where national heroes are buried."
+      }
+    ]
+  },
+  {
+    "name": "Athens",
+    "country": "Greece",
+    "continent": "Europe",
+    "description": "One of the oldest cities in the world, cradle of democracy.",
+    "pointsOfInterest": [
+      {
+        "name": "Acropolis",
+        "description": "Ancient citadel with the Parthenon."
+      },
+      {
+        "name": "Acropolis Museum",
+        "description": "Modern museum with finds from the Acropolis."
+      },
+      {
+        "name": "Plaka",
+        "description": "Old neighbourhood at the foot of the Acropolis."
+      }
+    ]
+  },
+  {
+    "name": "Baghdad",
+    "country": "Iraq",
+    "continent": "Asia",
+    "description": "Historic capital on the Tigris River, once the centre of the Islamic world.",
+    "pointsOfInterest": [
+      {
+        "name": "Al-Mutanabbi Street",
+        "description": "Famous book market street in the old city."
+      },
+      {
+        "name": "Iraq Museum",
+        "description": "Museum with treasures from Mesopotamian civilisations."
+      }
+    ]
+  },
+  {
+    "name": "Baku",
+    "country": "Azerbaijan",
+    "continent": "Asia",
+    "description": "Caspian Sea capital mixing an old walled city with modern skyscrapers.",
+    "pointsOfInterest": [
+      {
+        "name": "Old City (Icherisheher)",
+        "description": "UNESCO walled city with the Maiden Tower and the Shirvanshah palace."
+      },
+      {
+        "name": "Flame Towers",
+        "description": "Three flame-shaped skyscrapers that light up at night."
+      },
+      {
+        "name": "Heydar Aliyev Center",
+        "description": "Flowing white building designed by Zaha Hadid."
+      }
+    ]
+  },
+  {
+    "name": "Bamako",
+    "country": "Mali",
+    "continent": "Africa",
+    "description": "Capital on the Niger River, known for its music scene.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum of Mali",
+        "description": "Museum with textiles, masks and archaeological finds."
+      },
+      {
+        "name": "Grand Mosque of Bamako",
+        "description": "Large mosque in the city centre with two minarets."
+      }
+    ]
+  },
+  {
+    "name": "Bandar Seri Begawan",
+    "country": "Brunei",
+    "continent": "Asia",
+    "description": "Calm, wealthy capital on the island of Borneo.",
+    "pointsOfInterest": [
+      {
+        "name": "Sultan Omar Ali Saifuddien Mosque",
+        "description": "Golden-domed mosque standing in a lagoon."
+      },
+      {
+        "name": "Kampong Ayer",
+        "description": "Large water village of houses on stilts."
+      }
+    ]
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "continent": "Asia",
+    "description": "Lively capital known for temples, markets and street food.",
+    "pointsOfInterest": [
+      {
+        "name": "Grand Palace",
+        "description": "Royal palace complex with the Temple of the Emerald Buddha."
+      },
+      {
+        "name": "Wat Arun",
+        "description": "Temple of Dawn on the bank of the Chao Phraya River."
+      },
+      {
+        "name": "Chatuchak Weekend Market",
+        "description": "One of the largest weekend markets in the world."
+      }
+    ]
+  },
+  {
+    "name": "Bangui",
+    "country": "Central African Republic",
+    "continent": "Africa",
+    "description": "Capital on the banks of the Ubangi River, across from the DR Congo.",
+    "pointsOfInterest": [
+      {
+        "name": "Notre-Dame of Bangui Cathedral",
+        "description": "Red-brick Catholic cathedral in the centre of the city."
+      },
+      {
+        "name": "Boganda Museum",
+        "description": "National museum with musical instruments, tools and ethnographic collections."
+      }
+    ]
+  },
+  {
+    "name": "Banjul",
+    "country": "Gambia",
+    "continent": "Africa",
+    "description": "Small capital on an island where the Gambia River meets the Atlantic.",
+    "pointsOfInterest": [
+      {
+        "name": "Arch 22",
+        "description": "35-metre-high arch built to commemorate the 1994 coup, with a museum on top."
+      },
+      {
+        "name": "Albert Market",
+        "description": "Busy market with fabrics, crafts, fish and spices."
+      }
+    ]
+  },
+  {
+    "name": "Basseterre",
+    "country": "Saint Kitts and Nevis",
+    "continent": "North America",
+    "description": "Small harbour capital on the island of Saint Kitts.",
+    "pointsOfInterest": [
+      {
+        "name": "The Circus",
+        "description": "Small square with a Victorian clock tower."
+      },
+      {
+        "name": "Brimstone Hill Fortress",
+        "description": "UNESCO fortress on a hill outside the city."
+      }
+    ]
+  },
+  {
+    "name": "Beijing",
+    "country": "China",
+    "continent": "Asia",
+    "description": "Historic capital of China, full of imperial palaces and temples.",
+    "pointsOfInterest": [
+      {
+        "name": "Forbidden City",
+        "description": "Imperial palace complex from the Ming and Qing dynasties."
+      },
+      {
+        "name": "Temple of Heaven",
+        "description": "Temple complex where emperors prayed for good harvests."
+      },
+      {
+        "name": "Mutianyu Great Wall",
+        "description": "Restored section of the Great Wall, about 70 km from the city."
+      }
+    ]
+  },
+  {
+    "name": "Beirut",
+    "country": "Lebanon",
+    "continent": "Asia",
+    "description": "Mediterranean capital with a lively food and nightlife scene.",
+    "pointsOfInterest": [
+      {
+        "name": "Pigeon Rocks",
+        "description": "Two large rock formations off the coast of Raouché."
+      },
+      {
+        "name": "National Museum of Beirut",
+        "description": "Archaeological museum with Phoenician and Roman finds."
+      }
+    ]
+  },
+  {
+    "name": "Belgrade",
+    "country": "Serbia",
+    "continent": "Europe",
+    "description": "Capital where the Sava meets the Danube.",
+    "pointsOfInterest": [
+      {
+        "name": "Belgrade Fortress",
+        "description": "Fortress in Kalemegdan Park overlooking both rivers."
+      },
+      {
+        "name": "Church of Saint Sava",
+        "description": "One of the largest Orthodox churches in the world."
+      }
+    ]
+  },
+  {
+    "name": "Belmopan",
+    "country": "Belize",
+    "continent": "North America",
+    "description": "One of the smallest capitals in the Americas.",
+    "pointsOfInterest": [
+      {
+        "name": "Guanacaste National Park",
+        "description": "Small park with a huge Guanacaste tree."
+      },
+      {
+        "name": "St. Herman's Blue Hole",
+        "description": "Natural swimming hole and cave near the city."
+      }
+    ]
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "continent": "Europe",
+    "description": "Capital with a rich history, art scene and nightlife.",
+    "pointsOfInterest": [
+      {
+        "name": "Brandenburg Gate",
+        "description": "Neoclassical gate and symbol of German reunification."
+      },
+      {
+        "name": "East Side Gallery",
+        "description": "Longest remaining stretch of the Berlin Wall, covered in murals."
+      },
+      {
+        "name": "Museum Island",
+        "description": "UNESCO island with five world-class museums."
+      }
+    ]
+  },
+  {
+    "name": "Bern",
+    "country": "Switzerland",
+    "continent": "Europe",
+    "description": "Federal city with a medieval UNESCO old town.",
+    "pointsOfInterest": [
+      {
+        "name": "Zytglogge",
+        "description": "Medieval clock tower with an astronomical clock."
+      },
+      {
+        "name": "Bear Park",
+        "description": "Park on the river where the city's bears live."
+      }
+    ]
+  },
+  {
+    "name": "Bishkek",
+    "country": "Kyrgyzstan",
+    "continent": "Asia",
+    "description": "Green capital with a view of the Tian Shan mountains.",
+    "pointsOfInterest": [
+      {
+        "name": "Ala-Too Square",
+        "description": "Central square with the changing of the guard."
+      },
+      {
+        "name": "Osh Bazaar",
+        "description": "Large, busy market with spices, dried fruit and clothing."
+      }
+    ]
+  },
+  {
+    "name": "Bissau",
+    "country": "Guinea-Bissau",
+    "continent": "Africa",
+    "description": "Small capital on the Geba River estuary.",
+    "pointsOfInterest": [
+      {
+        "name": "Fortaleza de São José da Amura",
+        "description": "18th-century Portuguese fort in the city centre."
+      },
+      {
+        "name": "Bijagós Archipelago",
+        "description": "UNESCO biosphere reserve of islands, reachable by boat."
+      }
+    ]
+  },
+  {
+    "name": "Bogotá",
+    "country": "Colombia",
+    "continent": "South America",
+    "description": "High-altitude capital known for street art.",
+    "pointsOfInterest": [
+      {
+        "name": "Gold Museum",
+        "description": "Museum with tens of thousands of pre-Columbian gold objects."
+      },
+      {
+        "name": "Monserrate",
+        "description": "Mountain with a church overlooking the city."
+      },
+      {
+        "name": "La Candelaria",
+        "description": "Historic district with street art."
+      }
+    ]
+  },
+  {
+    "name": "Brasília",
+    "country": "Brazil",
+    "continent": "South America",
+    "description": "Futuristic capital designed by Oscar Niemeyer.",
+    "pointsOfInterest": [
+      {
+        "name": "Cathedral of Brasília",
+        "description": "Crown-shaped cathedral by Oscar Niemeyer."
+      },
+      {
+        "name": "National Congress",
+        "description": "Building with two towers and two domes."
+      }
+    ]
+  },
+  {
+    "name": "Bratislava",
+    "country": "Slovakia",
+    "continent": "Europe",
+    "description": "Compact capital on the Danube, close to Vienna.",
+    "pointsOfInterest": [
+      {
+        "name": "Bratislava Castle",
+        "description": "Rectangular castle with four towers above the old town."
+      },
+      {
+        "name": "Blue Church",
+        "description": "Art Nouveau church painted entirely in blue."
+      }
+    ]
+  },
+  {
+    "name": "Brazzaville",
+    "country": "Republic of the Congo",
+    "continent": "Africa",
+    "description": "Green, riverside capital directly across the Congo River from Kinshasa.",
+    "pointsOfInterest": [
+      {
+        "name": "Basilica of Sainte-Anne",
+        "description": "Church with a striking green-tiled roof, built in the 1940s."
+      },
+      {
+        "name": "Pierre Savorgnan de Brazza Memorial",
+        "description": "Marble memorial and museum dedicated to the city's founder."
+      }
+    ]
+  },
+  {
+    "name": "Bridgetown",
+    "country": "Barbados",
+    "continent": "North America",
+    "description": "UNESCO harbour capital with British colonial history.",
+    "pointsOfInterest": [
+      {
+        "name": "Parliament Buildings",
+        "description": "Neo-Gothic buildings of one of the oldest parliaments in the Americas."
+      },
+      {
+        "name": "Carlisle Bay",
+        "description": "Bay with beaches and shipwrecks to snorkel."
+      }
+    ]
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "continent": "Europe",
+    "description": "Capital of Belgium and seat of the European Union.",
+    "pointsOfInterest": [
+      {
+        "name": "Grand-Place",
+        "description": "UNESCO square with richly decorated guildhalls."
+      },
+      {
+        "name": "Atomium",
+        "description": "Giant model of an iron crystal, built for Expo 58."
+      },
+      {
+        "name": "Manneken Pis",
+        "description": "Small bronze statue that is a symbol of the city."
+      }
+    ]
+  },
+  {
+    "name": "Bucharest",
+    "country": "Romania",
+    "continent": "Europe",
+    "description": "Capital once known as the 'Little Paris of the East'.",
+    "pointsOfInterest": [
+      {
+        "name": "Palace of the Parliament",
+        "description": "One of the heaviest buildings in the world."
+      },
+      {
+        "name": "Romanian Athenaeum",
+        "description": "Concert hall with a dome and a painted fresco."
+      }
+    ]
+  },
+  {
+    "name": "Budapest",
+    "country": "Hungary",
+    "continent": "Europe",
+    "description": "Capital split by the Danube into Buda and Pest.",
+    "pointsOfInterest": [
+      {
+        "name": "Hungarian Parliament Building",
+        "description": "Neo-Gothic parliament on the bank of the Danube."
+      },
+      {
+        "name": "Széchenyi Thermal Bath",
+        "description": "One of the largest thermal baths in Europe."
+      },
+      {
+        "name": "Fisherman's Bastion",
+        "description": "Terrace with towers and views over the city."
+      }
+    ]
+  },
+  {
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "continent": "South America",
+    "description": "Elegant capital known for tango and steak.",
+    "pointsOfInterest": [
+      {
+        "name": "La Boca",
+        "description": "Colourful neighbourhood with the famous Caminito street."
+      },
+      {
+        "name": "Recoleta Cemetery",
+        "description": "Cemetery where Eva Perón is buried."
+      },
+      {
+        "name": "Teatro Colón",
+        "description": "One of the best opera houses in the world."
+      }
+    ]
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "continent": "Africa",
+    "description": "Huge metropolis on the Nile and the largest city in the Arab world.",
+    "pointsOfInterest": [
+      {
+        "name": "Pyramids of Giza",
+        "description": "The last surviving wonder of the ancient world, on the edge of the city."
+      },
+      {
+        "name": "Grand Egyptian Museum",
+        "description": "Enormous museum near the pyramids, home to the treasures of Tutankhamun."
+      },
+      {
+        "name": "Khan el-Khalili",
+        "description": "Historic bazaar in Islamic Cairo, full of spices, lamps and jewellery."
+      }
+    ]
+  },
+  {
+    "name": "Canberra",
+    "country": "Australia",
+    "continent": "Oceania",
+    "description": "Planned capital designed around a large artificial lake.",
+    "pointsOfInterest": [
+      {
+        "name": "Parliament House",
+        "description": "Parliament with a grass-covered roof you can walk on."
+      },
+      {
+        "name": "Australian War Memorial",
+        "description": "National memorial and military museum."
+      },
+      {
+        "name": "Lake Burley Griffin",
+        "description": "Large lake in the centre of the city."
+      }
+    ]
+  },
+  {
+    "name": "Caracas",
+    "country": "Venezuela",
+    "continent": "South America",
+    "description": "Capital in a valley at the foot of Mount Ávila.",
+    "pointsOfInterest": [
+      {
+        "name": "Ávila National Park",
+        "description": "Mountain park between Caracas and the sea."
+      },
+      {
+        "name": "Plaza Bolívar",
+        "description": "Central square dedicated to Simón Bolívar."
+      }
+    ]
+  },
+  {
+    "name": "Castries",
+    "country": "Saint Lucia",
+    "continent": "North America",
+    "description": "Harbour capital on the north-west coast of Saint Lucia.",
+    "pointsOfInterest": [
+      {
+        "name": "Castries Market",
+        "description": "Colourful market with spices and crafts."
+      },
+      {
+        "name": "Derek Walcott Square",
+        "description": "Square named after the Nobel laureate poet."
+      }
+    ]
+  },
+  {
+    "name": "Chișinău",
+    "country": "Moldova",
+    "continent": "Europe",
+    "description": "Green capital with many parks.",
+    "pointsOfInterest": [
+      {
+        "name": "Stefan cel Mare Central Park",
+        "description": "Oldest park in the city."
+      },
+      {
+        "name": "Cathedral of Christ's Nativity",
+        "description": "Orthodox cathedral in the city centre."
+      }
+    ]
+  },
+  {
+    "name": "Conakry",
+    "country": "Guinea",
+    "continent": "Africa",
+    "description": "Capital on the Kaloum peninsula, stretching out into the Atlantic.",
+    "pointsOfInterest": [
+      {
+        "name": "Grand Mosque of Conakry",
+        "description": "One of the largest mosques in West Africa."
+      },
+      {
+        "name": "Îles de Los",
+        "description": "Group of islands off the coast with beaches and fishing villages."
+      }
+    ]
+  },
+  {
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "continent": "Europe",
+    "description": "Bicycle-friendly capital known for design and colourful harbour houses.",
+    "pointsOfInterest": [
+      {
+        "name": "Nyhavn",
+        "description": "Colourful 17th-century harbour with cafés."
+      },
+      {
+        "name": "Tivoli Gardens",
+        "description": "One of the oldest amusement parks in the world."
+      },
+      {
+        "name": "The Little Mermaid",
+        "description": "Small bronze statue inspired by Hans Christian Andersen."
+      }
+    ]
+  },
+  {
+    "name": "Dakar",
+    "country": "Senegal",
+    "continent": "Africa",
+    "description": "Lively capital on the westernmost point of mainland Africa.",
+    "pointsOfInterest": [
+      {
+        "name": "African Renaissance Monument",
+        "description": "49-metre-high bronze statue on a hill overlooking the city."
+      },
+      {
+        "name": "Gorée Island",
+        "description": "UNESCO island and memorial to the Atlantic slave trade."
+      }
+    ]
+  },
+  {
+    "name": "Damascus",
+    "country": "Syria",
+    "continent": "Asia",
+    "description": "One of the oldest continuously inhabited cities in the world.",
+    "pointsOfInterest": [
+      {
+        "name": "Umayyad Mosque",
+        "description": "One of the largest and oldest mosques in the world."
+      },
+      {
+        "name": "Souq al-Hamidiyah",
+        "description": "Covered market in the old city."
+      }
+    ]
+  },
+  {
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "continent": "Asia",
+    "description": "One of the most densely populated cities in the world, full of rickshaws.",
+    "pointsOfInterest": [
+      {
+        "name": "Lalbagh Fort",
+        "description": "Unfinished 17th-century Mughal fort."
+      },
+      {
+        "name": "Ahsan Manzil",
+        "description": "Pink palace of the Nawabs of Dhaka on the Buriganga River."
+      }
+    ]
+  },
+  {
+    "name": "Dili",
+    "country": "Timor-Leste",
+    "continent": "Asia",
+    "description": "Coastal capital of one of the world's youngest countries.",
+    "pointsOfInterest": [
+      {
+        "name": "Cristo Rei of Dili",
+        "description": "27-metre Jesus statue on a hill above the sea."
+      },
+      {
+        "name": "Chega! Exhibition",
+        "description": "Exhibition in a former prison about the occupation period."
+      }
+    ]
+  },
+  {
+    "name": "Djibouti",
+    "country": "Djibouti",
+    "continent": "Africa",
+    "description": "Port city on the Gulf of Tadjoura, at the entrance to the Red Sea.",
+    "pointsOfInterest": [
+      {
+        "name": "Hamoudi Mosque",
+        "description": "Whitewashed mosque from 1906 in the heart of the old town."
+      },
+      {
+        "name": "Lake Assal",
+        "description": "Salt lake about 100 km away, the lowest point in Africa."
+      }
+    ]
+  },
+  {
+    "name": "Dodoma",
+    "country": "Tanzania",
+    "continent": "Africa",
+    "description": "Official capital in the centre of Tanzania.",
+    "pointsOfInterest": [
+      {
+        "name": "Gaddafi Mosque",
+        "description": "One of the largest mosques in East Africa."
+      },
+      {
+        "name": "Parliament of Tanzania",
+        "description": "Modern parliament building, the seat of the National Assembly."
+      }
+    ]
+  },
+  {
+    "name": "Doha",
+    "country": "Qatar",
+    "continent": "Asia",
+    "description": "Modern capital on the Persian Gulf with a striking skyline.",
+    "pointsOfInterest": [
+      {
+        "name": "Museum of Islamic Art",
+        "description": "Museum designed by I. M. Pei on its own island."
+      },
+      {
+        "name": "Souq Waqif",
+        "description": "Traditional market with spices, falcons and restaurants."
+      }
+    ]
+  },
+  {
+    "name": "Dublin",
+    "country": "Ireland",
+    "continent": "Europe",
+    "description": "Lively capital known for its pubs and literary history.",
+    "pointsOfInterest": [
+      {
+        "name": "Trinity College",
+        "description": "Old university that houses the Book of Kells."
+      },
+      {
+        "name": "Guinness Storehouse",
+        "description": "Museum about Guinness with a rooftop bar."
+      },
+      {
+        "name": "Temple Bar",
+        "description": "Lively district with pubs and live music."
+      }
+    ]
+  },
+  {
+    "name": "Dushanbe",
+    "country": "Tajikistan",
+    "continent": "Asia",
+    "description": "Capital in a mountain valley, whose name means 'Monday'.",
+    "pointsOfInterest": [
+      {
+        "name": "Rudaki Park",
+        "description": "Central park with fountains and a statue of the poet Rudaki."
+      },
+      {
+        "name": "National Museum of Tajikistan",
+        "description": "Museum with a giant sleeping Buddha statue."
+      }
+    ]
+  },
+  {
+    "name": "Freetown",
+    "country": "Sierra Leone",
+    "continent": "Africa",
+    "description": "Capital on a peninsula between mountains and the Atlantic.",
+    "pointsOfInterest": [
+      {
+        "name": "Tacugama Chimpanzee Sanctuary",
+        "description": "Rescue centre for chimpanzees in the hills above the city."
+      },
+      {
+        "name": "National Railway Museum",
+        "description": "Museum with old locomotives and carriages."
+      }
+    ]
+  },
+  {
+    "name": "Funafuti",
+    "country": "Tuvalu",
+    "continent": "Oceania",
+    "description": "Capital on a narrow atoll in the Pacific Ocean.",
+    "pointsOfInterest": [
+      {
+        "name": "Funafuti Conservation Area",
+        "description": "Protected marine area with coral reefs."
+      },
+      {
+        "name": "Funafuti Lagoon",
+        "description": "Large lagoon in the middle of the atoll."
+      }
+    ]
+  },
+  {
+    "name": "Gaborone",
+    "country": "Botswana",
+    "continent": "Africa",
+    "description": "Modern, planned capital founded shortly before independence in 1966.",
+    "pointsOfInterest": [
+      {
+        "name": "Three Dikgosi Monument",
+        "description": "Bronze statues of three chiefs who helped secure Botswana's independence."
+      },
+      {
+        "name": "Gaborone Game Reserve",
+        "description": "Small reserve inside the city with zebras, wildebeest and many birds."
+      }
+    ]
+  },
+  {
+    "name": "Georgetown",
+    "country": "Guyana",
+    "continent": "South America",
+    "description": "Coastal capital with Dutch and British colonial wooden buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "St. George's Cathedral",
+        "description": "One of the tallest wooden churches in the world."
+      },
+      {
+        "name": "Stabroek Market",
+        "description": "Market with an iron clock tower."
+      }
+    ]
+  },
+  {
+    "name": "Gitega",
+    "country": "Burundi",
+    "continent": "Africa",
+    "description": "Political capital of Burundi since 2019, in the country's central highlands.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum of Gitega",
+        "description": "Museum with ethnographic objects and the history of the Burundian kingdom."
+      },
+      {
+        "name": "Gishora Drum Sanctuary",
+        "description": "Sacred site where the famous royal drummers of Burundi perform."
+      }
+    ]
+  },
+  {
+    "name": "Guatemala City",
+    "country": "Guatemala",
+    "continent": "North America",
+    "description": "Largest city in Central America.",
+    "pointsOfInterest": [
+      {
+        "name": "National Palace",
+        "description": "Green-stone palace and point zero of the country."
+      },
+      {
+        "name": "Ixchel Museum",
+        "description": "Museum about traditional Mayan textiles."
+      }
+    ]
+  },
+  {
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "continent": "Asia",
+    "description": "Capital with a mix of lakes, French colonial buildings and street food.",
+    "pointsOfInterest": [
+      {
+        "name": "Hoan Kiem Lake",
+        "description": "Lake in the city centre with the Turtle Tower."
+      },
+      {
+        "name": "Temple of Literature",
+        "description": "Temple from 1070, home to Vietnam's first university."
+      },
+      {
+        "name": "Ho Chi Minh Mausoleum",
+        "description": "Resting place of revolutionary leader Ho Chi Minh."
+      }
+    ]
+  },
+  {
+    "name": "Harare",
+    "country": "Zimbabwe",
+    "continent": "Africa",
+    "description": "Green capital with wide streets and many jacaranda trees.",
+    "pointsOfInterest": [
+      {
+        "name": "National Gallery of Zimbabwe",
+        "description": "Gallery with contemporary African art and stone sculptures."
+      },
+      {
+        "name": "Mbare Musika",
+        "description": "The largest market and bus terminal in the city."
+      }
+    ]
+  },
+  {
+    "name": "Havana",
+    "country": "Cuba",
+    "continent": "North America",
+    "description": "Colourful capital with classic cars and colonial architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Old Havana",
+        "description": "UNESCO historic centre with colonial squares."
+      },
+      {
+        "name": "Malecón",
+        "description": "Long seaside promenade along the coast."
+      }
+    ]
+  },
+  {
+    "name": "Helsinki",
+    "country": "Finland",
+    "continent": "Europe",
+    "description": "Seaside capital known for design and saunas.",
+    "pointsOfInterest": [
+      {
+        "name": "Suomenlinna",
+        "description": "UNESCO sea fortress on a group of islands."
+      },
+      {
+        "name": "Helsinki Cathedral",
+        "description": "White Lutheran cathedral on Senate Square."
+      }
+    ]
+  },
+  {
+    "name": "Honiara",
+    "country": "Solomon Islands",
+    "continent": "Oceania",
+    "description": "Capital on the island of Guadalcanal.",
+    "pointsOfInterest": [
+      {
+        "name": "Solomon Islands National Museum",
+        "description": "Museum on the culture of the islands."
+      },
+      {
+        "name": "Honiara Central Market",
+        "description": "Market with fresh fruit, fish and shell money."
+      }
+    ]
+  },
+  {
+    "name": "Islamabad",
+    "country": "Pakistan",
+    "continent": "Asia",
+    "description": "Planned, green capital at the foot of the Margalla Hills.",
+    "pointsOfInterest": [
+      {
+        "name": "Faisal Mosque",
+        "description": "Modern mosque shaped like a Bedouin tent."
+      },
+      {
+        "name": "Pakistan Monument",
+        "description": "Flower-shaped monument symbolising the provinces."
+      }
+    ]
+  },
+  {
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "description": "Huge metropolis on the island of Java.",
+    "pointsOfInterest": [
+      {
+        "name": "National Monument (Monas)",
+        "description": "132-metre tower with a gold-covered flame on top."
+      },
+      {
+        "name": "Kota Tua",
+        "description": "Old Dutch colonial quarter with museums and cafés."
+      },
+      {
+        "name": "Istiqlal Mosque",
+        "description": "The largest mosque in Southeast Asia."
+      }
+    ]
+  },
+  {
+    "name": "Jerusalem",
+    "country": "Israel",
+    "continent": "Asia",
+    "description": "Seat of Israel's government; its status is internationally disputed.",
+    "pointsOfInterest": [
+      {
+        "name": "Old City of Jerusalem",
+        "description": "UNESCO walled city with sites holy to Judaism, Christianity and Islam."
+      },
+      {
+        "name": "Israel Museum",
+        "description": "Museum that houses the Dead Sea Scrolls."
+      }
+    ]
+  },
+  {
+    "name": "Juba",
+    "country": "South Sudan",
+    "continent": "Africa",
+    "description": "Capital of the world's youngest country, on the White Nile.",
+    "pointsOfInterest": [
+      {
+        "name": "John Garang Mausoleum",
+        "description": "Resting place of the leader of the independence movement."
+      },
+      {
+        "name": "White Nile Riverfront",
+        "description": "Riverbank along the White Nile, popular at sunset."
+      }
+    ]
+  },
+  {
+    "name": "Kabul",
+    "country": "Afghanistan",
+    "continent": "Asia",
+    "description": "Mountain-ringed capital with a history going back thousands of years.",
+    "pointsOfInterest": [
+      {
+        "name": "Babur's Gardens",
+        "description": "Terraced Mughal garden with the tomb of Emperor Babur."
+      },
+      {
+        "name": "National Museum of Afghanistan",
+        "description": "Museum with archaeological treasures from the country's history."
+      }
+    ]
+  },
+  {
+    "name": "Kampala",
+    "country": "Uganda",
+    "continent": "Africa",
+    "description": "Lively capital built on hills near Lake Victoria.",
+    "pointsOfInterest": [
+      {
+        "name": "Kasubi Tombs",
+        "description": "UNESCO burial site of the kings of Buganda."
+      },
+      {
+        "name": "Uganda Museum",
+        "description": "Oldest museum in East Africa, with cultural and natural history."
+      }
+    ]
+  },
+  {
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "continent": "Asia",
+    "description": "Valley capital full of temples, stupas and Himalayan views.",
+    "pointsOfInterest": [
+      {
+        "name": "Swayambhunath",
+        "description": "Hilltop stupa also known as the Monkey Temple."
+      },
+      {
+        "name": "Kathmandu Durbar Square",
+        "description": "Royal square with old palaces and temples."
+      },
+      {
+        "name": "Boudhanath",
+        "description": "One of the largest stupas in the world."
+      }
+    ]
+  },
+  {
+    "name": "Khartoum",
+    "country": "Sudan",
+    "continent": "Africa",
+    "description": "Capital where the Blue Nile and the White Nile meet.",
+    "pointsOfInterest": [
+      {
+        "name": "Al-Mogran",
+        "description": "Point where the Blue and White Nile join to form the Nile."
+      },
+      {
+        "name": "Tuti Island",
+        "description": "Green, agricultural island at the confluence of the two rivers."
+      }
+    ]
+  },
+  {
+    "name": "Kigali",
+    "country": "Rwanda",
+    "continent": "Africa",
+    "description": "Clean, hilly capital known for its safety and greenery.",
+    "pointsOfInterest": [
+      {
+        "name": "Kigali Genocide Memorial",
+        "description": "Memorial and museum about the 1994 genocide against the Tutsi."
+      },
+      {
+        "name": "Kimironko Market",
+        "description": "Busy market with fresh produce, fabrics and crafts."
+      }
+    ]
+  },
+  {
+    "name": "Kingston",
+    "country": "Jamaica",
+    "continent": "North America",
+    "description": "Capital and birthplace of reggae.",
+    "pointsOfInterest": [
+      {
+        "name": "Bob Marley Museum",
+        "description": "Former home and studio of Bob Marley."
+      },
+      {
+        "name": "Devon House",
+        "description": "Mansion from 1881, famous for its ice cream."
+      }
+    ]
+  },
+  {
+    "name": "Kingstown",
+    "country": "Saint Vincent and the Grenadines",
+    "continent": "North America",
+    "description": "Capital of a chain of Caribbean islands.",
+    "pointsOfInterest": [
+      {
+        "name": "Botanic Gardens of St. Vincent",
+        "description": "One of the oldest botanical gardens in the Americas."
+      },
+      {
+        "name": "Fort Charlotte",
+        "description": "Fort from 1806 on a ridge above the city."
+      }
+    ]
+  },
+  {
+    "name": "Kinshasa",
+    "country": "DR Congo",
+    "continent": "Africa",
+    "description": "One of Africa's largest cities, on the Congo River across from Brazzaville.",
+    "pointsOfInterest": [
+      {
+        "name": "Lola ya Bonobo",
+        "description": "The world's only sanctuary for orphaned bonobos."
+      },
+      {
+        "name": "National Museum of the DRC",
+        "description": "Modern museum opened in 2019 with Congolese art and history."
+      }
+    ]
+  },
+  {
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "continent": "Asia",
+    "description": "Modern capital known for its skyline and street food.",
+    "pointsOfInterest": [
+      {
+        "name": "Petronas Twin Towers",
+        "description": "452-metre twin towers with a skybridge between them."
+      },
+      {
+        "name": "Batu Caves",
+        "description": "Limestone caves with Hindu temples and a giant golden statue."
+      },
+      {
+        "name": "Jalan Alor",
+        "description": "Famous street food street in Bukit Bintang."
+      }
+    ]
+  },
+  {
+    "name": "Kuwait City",
+    "country": "Kuwait",
+    "continent": "Asia",
+    "description": "Wealthy, modern capital on the Persian Gulf.",
+    "pointsOfInterest": [
+      {
+        "name": "Kuwait Towers",
+        "description": "Three towers with blue-tiled spheres on the waterfront."
+      },
+      {
+        "name": "Souq Al-Mubarakiya",
+        "description": "One of the oldest markets in Kuwait."
+      }
+    ]
+  },
+  {
+    "name": "Kyiv",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "description": "Historic capital on the Dnipro River.",
+    "pointsOfInterest": [
+      {
+        "name": "Saint Sophia Cathedral",
+        "description": "UNESCO cathedral from the 11th century."
+      },
+      {
+        "name": "Kyiv Pechersk Lavra",
+        "description": "Historic Orthodox monastery with caves."
+      },
+      {
+        "name": "Maidan Nezalezhnosti",
+        "description": "Central Independence Square."
+      }
+    ]
+  },
+  {
+    "name": "Libreville",
+    "country": "Gabon",
+    "continent": "Africa",
+    "description": "Coastal capital on the Komo River estuary.",
+    "pointsOfInterest": [
+      {
+        "name": "Saint Michael's Church of Nkembo",
+        "description": "Church famous for its carved wooden columns."
+      },
+      {
+        "name": "Pongara National Park",
+        "description": "Park across the estuary with beaches, mangroves and nesting turtles."
+      }
+    ]
+  },
+  {
+    "name": "Lilongwe",
+    "country": "Malawi",
+    "continent": "Africa",
+    "description": "Spacious capital in the central region of Malawi.",
+    "pointsOfInterest": [
+      {
+        "name": "Lilongwe Wildlife Centre",
+        "description": "Sanctuary for rescued and injured wild animals."
+      },
+      {
+        "name": "Kamuzu Mausoleum",
+        "description": "Resting place of Malawi's first president Hastings Kamuzu Banda."
+      }
+    ]
+  },
+  {
+    "name": "Lima",
+    "country": "Peru",
+    "continent": "South America",
+    "description": "Coastal capital and a top city for food.",
+    "pointsOfInterest": [
+      {
+        "name": "Plaza Mayor of Lima",
+        "description": "Main square with the cathedral and the government palace."
+      },
+      {
+        "name": "Miraflores",
+        "description": "Neighbourhood with cliffs above the Pacific Ocean."
+      },
+      {
+        "name": "Larco Museum",
+        "description": "Museum with pre-Columbian art."
+      }
+    ]
+  },
+  {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "continent": "Europe",
+    "description": "Hilly capital on the Tagus, known for its trams and tiles.",
+    "pointsOfInterest": [
+      {
+        "name": "Belém Tower",
+        "description": "16th-century defensive tower on the Tagus."
+      },
+      {
+        "name": "Jerónimos Monastery",
+        "description": "UNESCO monastery in Manueline style."
+      },
+      {
+        "name": "Alfama",
+        "description": "Oldest district of Lisbon, home of fado."
+      }
+    ]
+  },
+  {
+    "name": "Ljubljana",
+    "country": "Slovenia",
+    "continent": "Europe",
+    "description": "Green, car-free city centre along the Ljubljanica River.",
+    "pointsOfInterest": [
+      {
+        "name": "Ljubljana Castle",
+        "description": "Castle on a hill above the old town."
+      },
+      {
+        "name": "Triple Bridge",
+        "description": "Three bridges side by side designed by Jože Plečnik."
+      }
+    ]
+  },
+  {
+    "name": "Lomé",
+    "country": "Togo",
+    "continent": "Africa",
+    "description": "Coastal capital on the border with Ghana.",
+    "pointsOfInterest": [
+      {
+        "name": "Akodessewa Fetish Market",
+        "description": "Large market for traditional voodoo objects and medicines."
+      },
+      {
+        "name": "Independence Monument",
+        "description": "Monument from 1960 marking the independence of Togo."
+      }
+    ]
+  },
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "description": "Global metropolis on the Thames.",
+    "pointsOfInterest": [
+      {
+        "name": "Tower of London",
+        "description": "Historic castle where the Crown Jewels are kept."
+      },
+      {
+        "name": "British Museum",
+        "description": "Museum with world history, including the Rosetta Stone."
+      },
+      {
+        "name": "Big Ben",
+        "description": "Clock tower at the Houses of Parliament."
+      }
+    ]
+  },
+  {
+    "name": "Luanda",
+    "country": "Angola",
+    "continent": "Africa",
+    "description": "Fast-growing coastal capital on the Atlantic with a long bay-side promenade.",
+    "pointsOfInterest": [
+      {
+        "name": "Fortress of São Miguel",
+        "description": "Portuguese fortress from 1576 that now houses the Armed Forces Museum."
+      },
+      {
+        "name": "Agostinho Neto Mausoleum",
+        "description": "Towering monument and resting place of Angola's first president."
+      },
+      {
+        "name": "Ilha do Cabo",
+        "description": "Narrow peninsula with beaches, restaurants and beach bars."
+      }
+    ]
+  },
+  {
+    "name": "Lusaka",
+    "country": "Zambia",
+    "continent": "Africa",
+    "description": "Fast-growing capital on a plateau in central Zambia.",
+    "pointsOfInterest": [
+      {
+        "name": "Lusaka National Museum",
+        "description": "Museum on Zambian history, culture and contemporary art."
+      },
+      {
+        "name": "Lilayi Elephant Nursery",
+        "description": "Rescue centre for orphaned elephants just outside the city."
+      }
+    ]
+  },
+  {
+    "name": "Luxembourg",
+    "country": "Luxembourg",
+    "continent": "Europe",
+    "description": "Capital on cliffs and in deep valleys, seat of EU institutions.",
+    "pointsOfInterest": [
+      {
+        "name": "Bock Casemates",
+        "description": "Underground tunnels in the rock of the old fortress."
+      },
+      {
+        "name": "Grand Ducal Palace",
+        "description": "Official residence of the Grand Duke."
+      }
+    ]
+  },
+  {
+    "name": "Madrid",
+    "country": "Spain",
+    "continent": "Europe",
+    "description": "Lively capital known for art museums and late dinners.",
+    "pointsOfInterest": [
+      {
+        "name": "Prado Museum",
+        "description": "One of the world's leading art museums."
+      },
+      {
+        "name": "Royal Palace of Madrid",
+        "description": "Official residence of the Spanish royal family."
+      },
+      {
+        "name": "Retiro Park",
+        "description": "Large park with a lake and the Crystal Palace."
+      }
+    ]
+  },
+  {
+    "name": "Majuro",
+    "country": "Marshall Islands",
+    "continent": "Oceania",
+    "description": "Capital on a narrow coral atoll.",
+    "pointsOfInterest": [
+      {
+        "name": "Alele Museum",
+        "description": "Museum on Marshallese culture and navigation."
+      },
+      {
+        "name": "Laura Beach",
+        "description": "Quiet beach on the western end of the atoll."
+      }
+    ]
+  },
+  {
+    "name": "Malabo",
+    "country": "Equatorial Guinea",
+    "continent": "Africa",
+    "description": "Capital on Bioko Island, with Spanish colonial architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Cathedral of Santa Isabel",
+        "description": "Neo-Gothic cathedral with two towers, completed in 1916."
+      },
+      {
+        "name": "Pico Basilé",
+        "description": "Highest mountain of the country, overlooking the city."
+      }
+    ]
+  },
+  {
+    "name": "Malé",
+    "country": "Maldives",
+    "continent": "Asia",
+    "description": "One of the most densely populated small capitals, on a coral island.",
+    "pointsOfInterest": [
+      {
+        "name": "Old Friday Mosque",
+        "description": "17th-century mosque built from carved coral stone."
+      },
+      {
+        "name": "Malé Fish Market",
+        "description": "Lively market where the day's tuna catch is sold."
+      }
+    ]
+  },
+  {
+    "name": "Managua",
+    "country": "Nicaragua",
+    "continent": "North America",
+    "description": "Capital on the shores of Lake Managua.",
+    "pointsOfInterest": [
+      {
+        "name": "Tiscapa Lagoon",
+        "description": "Crater lake with a park and views over the city."
+      },
+      {
+        "name": "Old Cathedral of Managua",
+        "description": "Cathedral damaged in the 1972 earthquake."
+      }
+    ]
+  },
+  {
+    "name": "Manama",
+    "country": "Bahrain",
+    "continent": "Asia",
+    "description": "Island capital and financial centre of the Persian Gulf.",
+    "pointsOfInterest": [
+      {
+        "name": "Bahrain Fort",
+        "description": "UNESCO archaeological site with a Portuguese-era fort."
+      },
+      {
+        "name": "Al Fateh Grand Mosque",
+        "description": "One of the largest mosques in the world."
+      }
+    ]
+  },
+  {
+    "name": "Manila",
+    "country": "Philippines",
+    "continent": "Asia",
+    "description": "Densely populated harbour capital on Manila Bay.",
+    "pointsOfInterest": [
+      {
+        "name": "Intramuros",
+        "description": "Historic walled city from the Spanish colonial era."
+      },
+      {
+        "name": "Rizal Park",
+        "description": "Large park dedicated to national hero José Rizal."
+      }
+    ]
+  },
+  {
+    "name": "Maputo",
+    "country": "Mozambique",
+    "continent": "Africa",
+    "description": "Port capital with wide avenues and Portuguese colonial buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Maputo Railway Station",
+        "description": "Elegant station from 1916, often counted among the world's most beautiful."
+      },
+      {
+        "name": "Fortress of Maputo",
+        "description": "Old Portuguese fort, now a museum."
+      }
+    ]
+  },
+  {
+    "name": "Maseru",
+    "country": "Lesotho",
+    "continent": "Africa",
+    "description": "Capital on the Caledon River, on the border with South Africa.",
+    "pointsOfInterest": [
+      {
+        "name": "Thaba Bosiu",
+        "description": "Sandstone plateau fortress of King Moshoeshoe I, founder of the nation."
+      },
+      {
+        "name": "Basotho Hat Building",
+        "description": "Craft shop shaped like the traditional Basotho straw hat."
+      }
+    ]
+  },
+  {
+    "name": "Mbabane",
+    "country": "Eswatini",
+    "continent": "Africa",
+    "description": "Administrative capital in the hills of north-western Eswatini.",
+    "pointsOfInterest": [
+      {
+        "name": "Sibebe Rock",
+        "description": "One of the largest granite domes in the world."
+      },
+      {
+        "name": "Mlilwane Wildlife Sanctuary",
+        "description": "Wildlife reserve in the nearby Ezulwini Valley."
+      }
+    ]
+  },
+  {
+    "name": "Mexico City",
+    "country": "Mexico",
+    "continent": "North America",
+    "description": "Huge capital built on the ruins of the Aztec city of Tenochtitlan.",
+    "pointsOfInterest": [
+      {
+        "name": "Zócalo",
+        "description": "One of the largest squares in the world."
+      },
+      {
+        "name": "National Museum of Anthropology",
+        "description": "Museum with the Aztec Sun Stone."
+      },
+      {
+        "name": "Frida Kahlo Museum",
+        "description": "Blue house where Frida Kahlo was born and lived."
+      }
+    ]
+  },
+  {
+    "name": "Minsk",
+    "country": "Belarus",
+    "continent": "Europe",
+    "description": "Capital with wide avenues and Soviet architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Independence Square",
+        "description": "One of the largest squares in Europe."
+      },
+      {
+        "name": "Island of Tears",
+        "description": "Memorial for the soldiers who died in Afghanistan."
+      }
+    ]
+  },
+  {
+    "name": "Mogadishu",
+    "country": "Somalia",
+    "continent": "Africa",
+    "description": "Historic port city on the Indian Ocean.",
+    "pointsOfInterest": [
+      {
+        "name": "Lido Beach",
+        "description": "Popular city beach lined with seafood restaurants."
+      },
+      {
+        "name": "Arba'a Rukun Mosque",
+        "description": "One of the oldest mosques in the city, from the 13th century."
+      }
+    ]
+  },
+  {
+    "name": "Monaco",
+    "country": "Monaco",
+    "continent": "Europe",
+    "description": "City-state on the French Riviera, known for casinos and the Grand Prix.",
+    "pointsOfInterest": [
+      {
+        "name": "Monte Carlo Casino",
+        "description": "Luxurious casino and opera house from the 19th century."
+      },
+      {
+        "name": "Prince's Palace",
+        "description": "Official residence of the Prince of Monaco."
+      },
+      {
+        "name": "Oceanographic Museum",
+        "description": "Museum and aquarium on a cliff above the sea."
+      }
+    ]
+  },
+  {
+    "name": "Monrovia",
+    "country": "Liberia",
+    "continent": "Africa",
+    "description": "Atlantic coastal capital named after US president James Monroe.",
+    "pointsOfInterest": [
+      {
+        "name": "Providence Island",
+        "description": "Island where freed American slaves first landed in 1822."
+      },
+      {
+        "name": "National Museum of Liberia",
+        "description": "Museum on the history and culture of Liberia."
+      }
+    ]
+  },
+  {
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "continent": "South America",
+    "description": "Relaxed capital on the Río de la Plata.",
+    "pointsOfInterest": [
+      {
+        "name": "Ciudad Vieja",
+        "description": "Old town with colonial buildings."
+      },
+      {
+        "name": "Rambla of Montevideo",
+        "description": "Long promenade along the coast."
+      },
+      {
+        "name": "Mercado del Puerto",
+        "description": "Market famous for its grilled meat."
+      }
+    ]
+  },
+  {
+    "name": "Moroni",
+    "country": "Comoros",
+    "continent": "Africa",
+    "description": "Small port capital on the island of Grande Comore.",
+    "pointsOfInterest": [
+      {
+        "name": "Old Friday Mosque",
+        "description": "Historic whitewashed mosque on the harbour, dating back to the 15th century."
+      },
+      {
+        "name": "Mount Karthala",
+        "description": "Active volcano with one of the largest craters in the world."
+      }
+    ]
+  },
+  {
+    "name": "Moscow",
+    "country": "Russia",
+    "continent": "Europe",
+    "description": "Largest city of Russia, with the Kremlin at its heart.",
+    "pointsOfInterest": [
+      {
+        "name": "Red Square",
+        "description": "Historic square beside the Kremlin."
+      },
+      {
+        "name": "St. Basil's Cathedral",
+        "description": "Church with colourful onion domes."
+      },
+      {
+        "name": "Moscow Kremlin",
+        "description": "Fortified complex and seat of the Russian government."
+      }
+    ]
+  },
+  {
+    "name": "Muscat",
+    "country": "Oman",
+    "continent": "Asia",
+    "description": "Capital between mountains and the sea, with whitewashed buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Sultan Qaboos Grand Mosque",
+        "description": "Grand mosque with one of the world's largest hand-woven carpets."
+      },
+      {
+        "name": "Mutrah Souq",
+        "description": "Traditional market on the Corniche."
+      }
+    ]
+  },
+  {
+    "name": "N'Djamena",
+    "country": "Chad",
+    "continent": "Africa",
+    "description": "Largest city of Chad, at the confluence of the Chari and Logone rivers.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum of Chad",
+        "description": "Museum with archaeological finds, including a cast of the Toumaï skull."
+      },
+      {
+        "name": "Grand Mosque of N'Djamena",
+        "description": "Large mosque with two tall minarets, also known as the King Faisal Mosque."
+      }
+    ]
+  },
+  {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "continent": "Africa",
+    "description": "East Africa's business hub, with a national park inside city limits.",
+    "pointsOfInterest": [
+      {
+        "name": "Nairobi National Park",
+        "description": "Savanna park with lions and rhinos, with skyscrapers in the background."
+      },
+      {
+        "name": "David Sheldrick Elephant Orphanage",
+        "description": "Rescue centre where orphaned baby elephants are raised."
+      },
+      {
+        "name": "Karen Blixen Museum",
+        "description": "Farmhouse of the author of 'Out of Africa'."
+      }
+    ]
+  },
+  {
+    "name": "Nassau",
+    "country": "Bahamas",
+    "continent": "North America",
+    "description": "Capital on New Providence Island, with colourful colonial buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Queen's Staircase",
+        "description": "Staircase of 66 steps carved out of limestone."
+      },
+      {
+        "name": "Fort Fincastle",
+        "description": "Small fort from 1793 with views over the city."
+      }
+    ]
+  },
+  {
+    "name": "Naypyidaw",
+    "country": "Myanmar",
+    "continent": "Asia",
+    "description": "Purpose-built capital known for its very wide, empty roads.",
+    "pointsOfInterest": [
+      {
+        "name": "Uppatasanti Pagoda",
+        "description": "Replica of the Shwedagon Pagoda."
+      },
+      {
+        "name": "Water Fountain Garden",
+        "description": "Large park with fountains and walking paths."
+      }
+    ]
+  },
+  {
+    "name": "New Delhi",
+    "country": "India",
+    "continent": "Asia",
+    "description": "Capital of India, mixing Mughal history and British-era boulevards.",
+    "pointsOfInterest": [
+      {
+        "name": "India Gate",
+        "description": "War memorial arch at the end of the Kartavya Path."
+      },
+      {
+        "name": "Humayun's Tomb",
+        "description": "UNESCO Mughal tomb that inspired the Taj Mahal."
+      },
+      {
+        "name": "Qutub Minar",
+        "description": "73-metre-high brick minaret from the 12th century."
+      }
+    ]
+  },
+  {
+    "name": "Ngerulmud",
+    "country": "Palau",
+    "continent": "Oceania",
+    "description": "One of the least populated capitals in the world.",
+    "pointsOfInterest": [
+      {
+        "name": "Palau Capitol Complex",
+        "description": "Government buildings inspired by the US Capitol."
+      },
+      {
+        "name": "Rock Islands",
+        "description": "UNESCO limestone islands in a turquoise lagoon."
+      }
+    ]
+  },
+  {
+    "name": "Niamey",
+    "country": "Niger",
+    "continent": "Africa",
+    "description": "Capital on the banks of the Niger River.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum Boubou Hama",
+        "description": "Open-air museum with a zoo, crafts and dinosaur skeletons."
+      },
+      {
+        "name": "Grand Mosque of Niamey",
+        "description": "Large mosque with a minaret you can climb."
+      }
+    ]
+  },
+  {
+    "name": "Nicosia",
+    "country": "Cyprus",
+    "continent": "Europe",
+    "description": "The last divided capital in Europe.",
+    "pointsOfInterest": [
+      {
+        "name": "Venetian Walls",
+        "description": "Star-shaped city walls from the 16th century."
+      },
+      {
+        "name": "Ledra Street",
+        "description": "Shopping street with a border crossing to the north."
+      }
+    ]
+  },
+  {
+    "name": "Nouakchott",
+    "country": "Mauritania",
+    "continent": "Africa",
+    "description": "Young desert capital on the Atlantic coast.",
+    "pointsOfInterest": [
+      {
+        "name": "Port de Pêche",
+        "description": "Lively fishing beach where hundreds of colourful boats come in."
+      },
+      {
+        "name": "Saudi Mosque",
+        "description": "Largest mosque in the city, with white minarets."
+      }
+    ]
+  },
+  {
+    "name": "Nuku'alofa",
+    "country": "Tonga",
+    "continent": "Oceania",
+    "description": "Capital of the last Polynesian kingdom.",
+    "pointsOfInterest": [
+      {
+        "name": "Royal Palace of Tonga",
+        "description": "White wooden palace from 1867."
+      },
+      {
+        "name": "Mapu'a 'a Vaea Blowholes",
+        "description": "Coastline where seawater sprays high through the rocks."
+      }
+    ]
+  },
+  {
+    "name": "Oslo",
+    "country": "Norway",
+    "continent": "Europe",
+    "description": "Green capital at the end of the Oslofjord.",
+    "pointsOfInterest": [
+      {
+        "name": "Oslo Opera House",
+        "description": "Opera house with a roof you can walk on."
+      },
+      {
+        "name": "Vigeland Park",
+        "description": "Park with more than 200 sculptures by Gustav Vigeland."
+      },
+      {
+        "name": "Munch Museum",
+        "description": "Museum with works by Edvard Munch, including 'The Scream'."
+      }
+    ]
+  },
+  {
+    "name": "Ottawa",
+    "country": "Canada",
+    "continent": "North America",
+    "description": "Bilingual capital on the Ottawa River.",
+    "pointsOfInterest": [
+      {
+        "name": "Parliament Hill",
+        "description": "Gothic Revival buildings of the Canadian Parliament."
+      },
+      {
+        "name": "Rideau Canal",
+        "description": "UNESCO canal that becomes a skating rink in winter."
+      },
+      {
+        "name": "National Gallery of Canada",
+        "description": "Glass museum with a giant spider sculpture."
+      }
+    ]
+  },
+  {
+    "name": "Ouagadougou",
+    "country": "Burkina Faso",
+    "continent": "Africa",
+    "description": "Cultural hub known for hosting FESPACO, Africa's biggest film festival.",
+    "pointsOfInterest": [
+      {
+        "name": "Ouagadougou Cathedral",
+        "description": "Red-brick Catholic cathedral, one of the largest in West Africa."
+      },
+      {
+        "name": "National Museum of Burkina Faso",
+        "description": "Collection of masks, statues and traditional costumes from across the country."
+      }
+    ]
+  },
+  {
+    "name": "Palikir",
+    "country": "Micronesia",
+    "continent": "Oceania",
+    "description": "Small capital on the island of Pohnpei.",
+    "pointsOfInterest": [
+      {
+        "name": "Nan Madol",
+        "description": "UNESCO ruins of a city built on artificial islets."
+      },
+      {
+        "name": "Kepirohi Waterfall",
+        "description": "Waterfall in the rainforest of Pohnpei."
+      }
+    ]
+  },
+  {
+    "name": "Panama City",
+    "country": "Panama",
+    "continent": "North America",
+    "description": "Modern capital at the entrance of the Panama Canal.",
+    "pointsOfInterest": [
+      {
+        "name": "Miraflores Locks",
+        "description": "Locks of the Panama Canal with a visitor centre."
+      },
+      {
+        "name": "Casco Viejo",
+        "description": "UNESCO historic quarter with colonial buildings."
+      }
+    ]
+  },
+  {
+    "name": "Paramaribo",
+    "country": "Suriname",
+    "continent": "South America",
+    "description": "Capital with a UNESCO centre of Dutch colonial buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Fort Zeelandia",
+        "description": "Historic fort on the Suriname River."
+      },
+      {
+        "name": "St. Peter and Paul Cathedral",
+        "description": "One of the largest wooden buildings in the Americas."
+      }
+    ]
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "continent": "Europe",
+    "description": "Capital on the Seine, famous for art, fashion and food.",
+    "pointsOfInterest": [
+      {
+        "name": "Eiffel Tower",
+        "description": "A wrought iron lattice tower on the Champ de Mars, named after engineer Gustave Eiffel."
+      },
+      {
+        "name": "The Louvre",
+        "description": "The world's largest museum."
+      },
+      {
+        "name": "Notre-Dame de Paris",
+        "description": "Gothic cathedral that reopened in 2024 after the fire."
+      }
+    ]
+  },
+  {
+    "name": "Phnom Penh",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "description": "Capital where the Mekong and Tonlé Sap rivers meet.",
+    "pointsOfInterest": [
+      {
+        "name": "Royal Palace",
+        "description": "Complex of Khmer-style buildings, including the Silver Pagoda."
+      },
+      {
+        "name": "Tuol Sleng Genocide Museum",
+        "description": "Former prison from the Khmer Rouge era, now a museum."
+      }
+    ]
+  },
+  {
+    "name": "Podgorica",
+    "country": "Montenegro",
+    "continent": "Europe",
+    "description": "Small capital where two rivers meet.",
+    "pointsOfInterest": [
+      {
+        "name": "Millennium Bridge",
+        "description": "Modern cable-stayed bridge over the Morača River."
+      },
+      {
+        "name": "Cathedral of the Resurrection of Christ",
+        "description": "Orthodox cathedral with golden domes."
+      }
+    ]
+  },
+  {
+    "name": "Port Louis",
+    "country": "Mauritius",
+    "continent": "Africa",
+    "description": "Harbour capital with a mix of Indian, Creole, French and Chinese culture.",
+    "pointsOfInterest": [
+      {
+        "name": "Aapravasi Ghat",
+        "description": "UNESCO site where indentured labourers from India arrived."
+      },
+      {
+        "name": "Le Caudan Waterfront",
+        "description": "Harbour-side area with shops, restaurants and museums."
+      }
+    ]
+  },
+  {
+    "name": "Port Moresby",
+    "country": "Papua New Guinea",
+    "continent": "Oceania",
+    "description": "Capital on the south coast of New Guinea.",
+    "pointsOfInterest": [
+      {
+        "name": "National Museum and Art Gallery",
+        "description": "Museum with masks, canoes and traditional art."
+      },
+      {
+        "name": "Port Moresby Nature Park",
+        "description": "Park with birds of paradise and tree kangaroos."
+      }
+    ]
+  },
+  {
+    "name": "Port Vila",
+    "country": "Vanuatu",
+    "continent": "Oceania",
+    "description": "Harbour capital on the island of Efate.",
+    "pointsOfInterest": [
+      {
+        "name": "Vanuatu Cultural Centre",
+        "description": "Museum with sand drawings and traditional objects."
+      },
+      {
+        "name": "Mele Cascades",
+        "description": "Waterfalls with natural pools near the city."
+      }
+    ]
+  },
+  {
+    "name": "Port of Spain",
+    "country": "Trinidad and Tobago",
+    "continent": "North America",
+    "description": "Lively capital and home of the famous Carnival.",
+    "pointsOfInterest": [
+      {
+        "name": "Queen's Park Savannah",
+        "description": "Large park and centre of the Carnival."
+      },
+      {
+        "name": "Magnificent Seven",
+        "description": "Row of seven colonial mansions."
+      }
+    ]
+  },
+  {
+    "name": "Port-au-Prince",
+    "country": "Haiti",
+    "continent": "North America",
+    "description": "Harbour capital on the Gulf of Gonâve.",
+    "pointsOfInterest": [
+      {
+        "name": "Champ de Mars",
+        "description": "Large central square and park."
+      },
+      {
+        "name": "Museum of the Haitian National Pantheon",
+        "description": "Museum on the history of Haiti."
+      }
+    ]
+  },
+  {
+    "name": "Porto-Novo",
+    "country": "Benin",
+    "continent": "Africa",
+    "description": "Official capital of Benin, with colonial Afro-Brazilian architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Great Mosque of Porto-Novo",
+        "description": "Colourful mosque built in Afro-Brazilian style, modelled on a church in Salvador da Bahia."
+      },
+      {
+        "name": "Honmè Royal Palace",
+        "description": "Former palace of the kings of Porto-Novo, now a museum."
+      }
+    ]
+  },
+  {
+    "name": "Prague",
+    "country": "Czechia",
+    "continent": "Europe",
+    "description": "Fairytale capital on the Vltava River.",
+    "pointsOfInterest": [
+      {
+        "name": "Charles Bridge",
+        "description": "Gothic stone bridge lined with statues."
+      },
+      {
+        "name": "Prague Castle",
+        "description": "One of the largest castle complexes in the world."
+      },
+      {
+        "name": "Old Town Square",
+        "description": "Historic square with the Astronomical Clock."
+      }
+    ]
+  },
+  {
+    "name": "Praia",
+    "country": "Cabo Verde",
+    "continent": "Africa",
+    "description": "Capital of the Cape Verde islands, located on the island of Santiago.",
+    "pointsOfInterest": [
+      {
+        "name": "Plateau",
+        "description": "Historic centre on a hilltop with colonial buildings and a lively market."
+      },
+      {
+        "name": "Cidade Velha",
+        "description": "Nearby UNESCO town, the first European colonial settlement in the tropics."
+      }
+    ]
+  },
+  {
+    "name": "Pretoria",
+    "country": "South Africa",
+    "continent": "Africa",
+    "description": "Administrative capital, famous for its purple jacaranda trees.",
+    "pointsOfInterest": [
+      {
+        "name": "Union Buildings",
+        "description": "Seat of government where Nelson Mandela was inaugurated."
+      },
+      {
+        "name": "Voortrekker Monument",
+        "description": "Granite monument on a hill south of the city."
+      }
+    ]
+  },
+  {
+    "name": "Pyongyang",
+    "country": "North Korea",
+    "continent": "Asia",
+    "description": "Secretive capital of North Korea, full of monuments.",
+    "pointsOfInterest": [
+      {
+        "name": "Juche Tower",
+        "description": "170-metre-high tower with a red torch on top."
+      },
+      {
+        "name": "Kim Il Sung Square",
+        "description": "Large square used for military parades."
+      }
+    ]
+  },
+  {
+    "name": "Quito",
+    "country": "Ecuador",
+    "continent": "South America",
+    "description": "UNESCO capital at 2,850 metres in the Andes.",
+    "pointsOfInterest": [
+      {
+        "name": "Historic Centre of Quito",
+        "description": "One of the best-preserved colonial centres in Latin America."
+      },
+      {
+        "name": "Mitad del Mundo",
+        "description": "Monument on the equator just outside the city."
+      }
+    ]
+  },
+  {
+    "name": "Rabat",
+    "country": "Morocco",
+    "continent": "Africa",
+    "description": "Atlantic coastal capital with a UNESCO-listed historic centre.",
+    "pointsOfInterest": [
+      {
+        "name": "Hassan Tower",
+        "description": "Minaret of an unfinished 12th-century mosque."
+      },
+      {
+        "name": "Kasbah of the Udayas",
+        "description": "Blue-and-white fortified quarter at the mouth of the Bou Regreg."
+      }
+    ]
+  },
+  {
+    "name": "Ramallah",
+    "country": "Palestine",
+    "continent": "Asia",
+    "description": "Administrative seat of the Palestinian Authority in the West Bank.",
+    "pointsOfInterest": [
+      {
+        "name": "Yasser Arafat Mausoleum",
+        "description": "Resting place and museum of Yasser Arafat."
+      },
+      {
+        "name": "Mahmoud Darwish Museum",
+        "description": "Museum and garden dedicated to the Palestinian poet."
+      }
+    ]
+  },
+  {
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "continent": "Europe",
+    "description": "The world's northernmost capital of a sovereign state.",
+    "pointsOfInterest": [
+      {
+        "name": "Hallgrímskirkja",
+        "description": "Church inspired by basalt columns."
+      },
+      {
+        "name": "Harpa",
+        "description": "Concert hall with a glass façade on the harbour."
+      }
+    ]
+  },
+  {
+    "name": "Riga",
+    "country": "Latvia",
+    "continent": "Europe",
+    "description": "Baltic capital famous for its Art Nouveau buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "House of the Blackheads",
+        "description": "Richly decorated guild building in the old town."
+      },
+      {
+        "name": "Riga Central Market",
+        "description": "Market in former Zeppelin hangars."
+      }
+    ]
+  },
+  {
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "continent": "Asia",
+    "description": "Fast-growing desert capital in the centre of the Arabian Peninsula.",
+    "pointsOfInterest": [
+      {
+        "name": "Kingdom Centre",
+        "description": "Skyscraper with a sky bridge at the top."
+      },
+      {
+        "name": "Masmak Fortress",
+        "description": "Clay and mud-brick fort from the 19th century."
+      },
+      {
+        "name": "Diriyah",
+        "description": "UNESCO historic mud-brick city on the edge of Riyadh."
+      }
+    ]
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "continent": "Europe",
+    "description": "The Eternal City, full of ancient ruins and churches.",
+    "pointsOfInterest": [
+      {
+        "name": "Colosseum",
+        "description": "Roman amphitheatre from the 1st century."
+      },
+      {
+        "name": "Trevi Fountain",
+        "description": "Baroque fountain where you throw a coin to come back."
+      },
+      {
+        "name": "Pantheon",
+        "description": "Roman temple with an open dome."
+      }
+    ]
+  },
+  {
+    "name": "Roseau",
+    "country": "Dominica",
+    "continent": "North America",
+    "description": "Small capital on a lush volcanic island.",
+    "pointsOfInterest": [
+      {
+        "name": "Dominica Botanic Gardens",
+        "description": "Botanical garden from the 19th century."
+      },
+      {
+        "name": "Trafalgar Falls",
+        "description": "Twin waterfalls in the rainforest near the city."
+      }
+    ]
+  },
+  {
+    "name": "Saint John's",
+    "country": "Antigua and Barbuda",
+    "continent": "North America",
+    "description": "Caribbean harbour capital on the island of Antigua.",
+    "pointsOfInterest": [
+      {
+        "name": "St. John's Cathedral",
+        "description": "Baroque cathedral with two white towers."
+      },
+      {
+        "name": "Heritage Quay",
+        "description": "Harbour area with shops where cruise ships dock."
+      }
+    ]
+  },
+  {
+    "name": "San José",
+    "country": "Costa Rica",
+    "continent": "North America",
+    "description": "Capital in the Central Valley, surrounded by volcanoes.",
+    "pointsOfInterest": [
+      {
+        "name": "National Theatre of Costa Rica",
+        "description": "Elegant 19th-century theatre."
+      },
+      {
+        "name": "Pre-Columbian Gold Museum",
+        "description": "Museum with pre-Columbian gold objects."
+      }
+    ]
+  },
+  {
+    "name": "San Marino",
+    "country": "San Marino",
+    "continent": "Europe",
+    "description": "Capital on Mount Titano, in one of the oldest republics in the world.",
+    "pointsOfInterest": [
+      {
+        "name": "Three Towers of San Marino",
+        "description": "Three medieval towers on the peaks of Mount Titano."
+      },
+      {
+        "name": "Palazzo Pubblico",
+        "description": "Town hall and seat of the government."
+      }
+    ]
+  },
+  {
+    "name": "San Salvador",
+    "country": "El Salvador",
+    "continent": "North America",
+    "description": "Capital in a valley surrounded by volcanoes.",
+    "pointsOfInterest": [
+      {
+        "name": "San Salvador Volcano",
+        "description": "Volcano with a large crater just outside the city."
+      },
+      {
+        "name": "Metropolitan Cathedral",
+        "description": "Cathedral where Archbishop Óscar Romero is buried."
+      }
+    ]
+  },
+  {
+    "name": "Sanaa",
+    "country": "Yemen",
+    "continent": "Asia",
+    "description": "One of the highest capitals in the world, with tower houses.",
+    "pointsOfInterest": [
+      {
+        "name": "Old City of Sanaa",
+        "description": "UNESCO old town with decorated multi-storey houses."
+      },
+      {
+        "name": "Bab al-Yaman",
+        "description": "Historic gate to the old city."
+      }
+    ]
+  },
+  {
+    "name": "Santiago",
+    "country": "Chile",
+    "continent": "South America",
+    "description": "Capital at the foot of the Andes.",
+    "pointsOfInterest": [
+      {
+        "name": "Cerro San Cristóbal",
+        "description": "Hill with a funicular and a statue of the Virgin Mary."
+      },
+      {
+        "name": "La Moneda Palace",
+        "description": "Presidential palace in the city centre."
+      }
+    ]
+  },
+  {
+    "name": "Santo Domingo",
+    "country": "Dominican Republic",
+    "continent": "North America",
+    "description": "The oldest European city in the Americas.",
+    "pointsOfInterest": [
+      {
+        "name": "Zona Colonial",
+        "description": "UNESCO colonial quarter with the first cathedral in the Americas."
+      },
+      {
+        "name": "Los Tres Ojos",
+        "description": "Limestone caves with three underground lakes."
+      }
+    ]
+  },
+  {
+    "name": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "description": "Capital where East and West meet, in a valley.",
+    "pointsOfInterest": [
+      {
+        "name": "Baščaršija",
+        "description": "Ottoman old bazaar with coppersmiths and cevapi."
+      },
+      {
+        "name": "Latin Bridge",
+        "description": "Bridge near where Archduke Franz Ferdinand was assassinated."
+      }
+    ]
+  },
+  {
+    "name": "Seoul",
+    "country": "South Korea",
+    "continent": "Asia",
+    "description": "High-tech capital mixing palaces and K-pop culture.",
+    "pointsOfInterest": [
+      {
+        "name": "Gyeongbokgung Palace",
+        "description": "Largest of the five royal palaces of the Joseon dynasty."
+      },
+      {
+        "name": "Bukchon Hanok Village",
+        "description": "Neighbourhood with traditional Korean houses."
+      },
+      {
+        "name": "N Seoul Tower",
+        "description": "Tower on Namsan mountain with views over the city."
+      }
+    ]
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "continent": "Asia",
+    "description": "City-state known for its cleanliness, food courts and green architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Gardens by the Bay",
+        "description": "Futuristic gardens with giant Supertrees."
+      },
+      {
+        "name": "Marina Bay Sands",
+        "description": "Hotel with a rooftop pool on top of three towers."
+      },
+      {
+        "name": "Singapore Botanic Gardens",
+        "description": "UNESCO tropical garden with a famous orchid garden."
+      }
+    ]
+  },
+  {
+    "name": "Skopje",
+    "country": "North Macedonia",
+    "continent": "Europe",
+    "description": "Capital known for its many statues and an Ottoman bazaar.",
+    "pointsOfInterest": [
+      {
+        "name": "Old Bazaar",
+        "description": "One of the largest Ottoman bazaars in the Balkans."
+      },
+      {
+        "name": "Stone Bridge",
+        "description": "15th-century bridge over the Vardar River."
+      }
+    ]
+  },
+  {
+    "name": "Sofia",
+    "country": "Bulgaria",
+    "continent": "Europe",
+    "description": "Capital at the foot of Mount Vitosha.",
+    "pointsOfInterest": [
+      {
+        "name": "Alexander Nevsky Cathedral",
+        "description": "Orthodox cathedral with golden domes."
+      },
+      {
+        "name": "Vitosha Boulevard",
+        "description": "Main shopping street with a view of the mountain."
+      }
+    ]
+  },
+  {
+    "name": "South Tarawa",
+    "country": "Kiribati",
+    "continent": "Oceania",
+    "description": "Capital spread over the islets of the Tarawa atoll.",
+    "pointsOfInterest": [
+      {
+        "name": "Tarawa Lagoon",
+        "description": "Lagoon surrounded by the islands of the atoll."
+      },
+      {
+        "name": "Betio WWII Relics",
+        "description": "Remains of the 1943 Battle of Tarawa."
+      }
+    ]
+  },
+  {
+    "name": "Sri Jayawardenepura Kotte",
+    "country": "Sri Lanka",
+    "continent": "Asia",
+    "description": "Legislative capital of Sri Lanka, next to Colombo.",
+    "pointsOfInterest": [
+      {
+        "name": "Parliament of Sri Lanka",
+        "description": "Parliament building on an island in Diyawanna Lake."
+      },
+      {
+        "name": "Diyawanna Lake",
+        "description": "Lake with walking paths and wetland birds."
+      }
+    ]
+  },
+  {
+    "name": "St. George's",
+    "country": "Grenada",
+    "continent": "North America",
+    "description": "Harbour capital known as one of the prettiest in the Caribbean.",
+    "pointsOfInterest": [
+      {
+        "name": "Fort George",
+        "description": "18th-century fort with views over the harbour."
+      },
+      {
+        "name": "Grand Anse Beach",
+        "description": "Long white beach just south of the city."
+      }
+    ]
+  },
+  {
+    "name": "Stockholm",
+    "country": "Sweden",
+    "continent": "Europe",
+    "description": "Capital built on fourteen islands.",
+    "pointsOfInterest": [
+      {
+        "name": "Vasa Museum",
+        "description": "Museum with an almost fully preserved 17th-century warship."
+      },
+      {
+        "name": "Gamla Stan",
+        "description": "Old town with narrow streets and colourful houses."
+      },
+      {
+        "name": "Skansen",
+        "description": "Oldest open-air museum in the world."
+      }
+    ]
+  },
+  {
+    "name": "Sucre",
+    "country": "Bolivia",
+    "continent": "South America",
+    "description": "Constitutional capital with a white colonial centre.",
+    "pointsOfInterest": [
+      {
+        "name": "Casa de la Libertad",
+        "description": "Building where Bolivia's independence was signed."
+      },
+      {
+        "name": "Cal Orck'o",
+        "description": "Wall with thousands of dinosaur footprints."
+      }
+    ]
+  },
+  {
+    "name": "Suva",
+    "country": "Fiji",
+    "continent": "Oceania",
+    "description": "Largest city in the South Pacific outside Australia and New Zealand.",
+    "pointsOfInterest": [
+      {
+        "name": "Fiji Museum",
+        "description": "Museum on the history and culture of Fiji."
+      },
+      {
+        "name": "Thurston Gardens",
+        "description": "Botanical garden in the city centre."
+      }
+    ]
+  },
+  {
+    "name": "São Tomé",
+    "country": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "description": "Small colonial capital on a tropical island in the Gulf of Guinea.",
+    "pointsOfInterest": [
+      {
+        "name": "Fort of São Sebastião",
+        "description": "16th-century fort that houses the National Museum."
+      },
+      {
+        "name": "São Tomé Cathedral",
+        "description": "Cathedral originally from the 16th century in the city centre."
+      }
+    ]
+  },
+  {
+    "name": "Tallinn",
+    "country": "Estonia",
+    "continent": "Europe",
+    "description": "Capital with one of the best-preserved medieval old towns.",
+    "pointsOfInterest": [
+      {
+        "name": "Tallinn Old Town",
+        "description": "UNESCO old town with city walls and towers."
+      },
+      {
+        "name": "Kadriorg Palace",
+        "description": "Baroque palace built by Peter the Great."
+      }
+    ]
+  },
+  {
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "continent": "Asia",
+    "description": "Largest city in Central Asia, with Soviet and Islamic architecture.",
+    "pointsOfInterest": [
+      {
+        "name": "Tashkent Metro",
+        "description": "Metro famous for its richly decorated stations."
+      },
+      {
+        "name": "Chorsu Bazaar",
+        "description": "Large market under a blue dome."
+      }
+    ]
+  },
+  {
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "continent": "Asia",
+    "description": "Capital in the Caucasus, known for its sulphur baths and wooden balconies.",
+    "pointsOfInterest": [
+      {
+        "name": "Narikala Fortress",
+        "description": "Ancient fortress overlooking the old town, reachable by cable car."
+      },
+      {
+        "name": "Abanotubani",
+        "description": "Historic district with domed sulphur bathhouses."
+      }
+    ]
+  },
+  {
+    "name": "Tegucigalpa",
+    "country": "Honduras",
+    "continent": "North America",
+    "description": "Hilly capital in the central highlands.",
+    "pointsOfInterest": [
+      {
+        "name": "Cristo del Picacho",
+        "description": "Large Christ statue on a mountain above the city."
+      },
+      {
+        "name": "Tegucigalpa Cathedral",
+        "description": "Baroque cathedral from the 18th century."
+      }
+    ]
+  },
+  {
+    "name": "Tehran",
+    "country": "Iran",
+    "continent": "Asia",
+    "description": "Huge capital at the foot of the Alborz mountains.",
+    "pointsOfInterest": [
+      {
+        "name": "Golestan Palace",
+        "description": "UNESCO palace complex of the Qajar dynasty."
+      },
+      {
+        "name": "Azadi Tower",
+        "description": "Iconic white marble tower built in 1971."
+      },
+      {
+        "name": "Grand Bazaar of Tehran",
+        "description": "Huge covered market with kilometres of corridors."
+      }
+    ]
+  },
+  {
+    "name": "Thimphu",
+    "country": "Bhutan",
+    "continent": "Asia",
+    "description": "Mountain capital famous for having no traffic lights.",
+    "pointsOfInterest": [
+      {
+        "name": "Buddha Dordenma",
+        "description": "Gigantic golden Buddha statue overlooking the valley."
+      },
+      {
+        "name": "Tashichho Dzong",
+        "description": "Fortress monastery that is the seat of government."
+      }
+    ]
+  },
+  {
+    "name": "Tirana",
+    "country": "Albania",
+    "continent": "Europe",
+    "description": "Colourful capital known for its painted buildings.",
+    "pointsOfInterest": [
+      {
+        "name": "Skanderbeg Square",
+        "description": "Large central square named after the national hero."
+      },
+      {
+        "name": "Bunk'Art",
+        "description": "Museum in a former Cold War bunker."
+      }
+    ]
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "continent": "Asia",
+    "description": "The largest metropolitan area in the world, full of neon and temples.",
+    "pointsOfInterest": [
+      {
+        "name": "Senso-ji",
+        "description": "Tokyo's oldest temple, in the district of Asakusa."
+      },
+      {
+        "name": "Shibuya Crossing",
+        "description": "Famous crossing where thousands of people cross at once."
+      },
+      {
+        "name": "Meiji Shrine",
+        "description": "Shinto shrine in a forest in the middle of the city."
+      }
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "country": "Libya",
+    "continent": "Africa",
+    "description": "Mediterranean capital with an old walled medina.",
+    "pointsOfInterest": [
+      {
+        "name": "Red Castle",
+        "description": "Historic fortress (Assaraya al-Hamra) overlooking the harbour."
+      },
+      {
+        "name": "Arch of Marcus Aurelius",
+        "description": "Roman triumphal arch from the 2nd century, in the old city."
+      }
+    ]
+  },
+  {
+    "name": "Tunis",
+    "country": "Tunisia",
+    "continent": "Africa",
+    "description": "Mediterranean capital with an old medina and Roman history nearby.",
+    "pointsOfInterest": [
+      {
+        "name": "Medina of Tunis",
+        "description": "UNESCO old town with souks, mosques and palaces."
+      },
+      {
+        "name": "Bardo National Museum",
+        "description": "One of the world's finest collections of Roman mosaics."
+      },
+      {
+        "name": "Carthage",
+        "description": "Ruins of the ancient city of Carthage, just outside Tunis."
+      }
+    ]
+  },
+  {
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "continent": "Asia",
+    "description": "One of the coldest capitals in the world.",
+    "pointsOfInterest": [
+      {
+        "name": "Sükhbaatar Square",
+        "description": "Main square with a large statue of Genghis Khan."
+      },
+      {
+        "name": "Gandan Monastery",
+        "description": "Largest Buddhist monastery in Mongolia."
+      }
+    ]
+  },
+  {
+    "name": "Vaduz",
+    "country": "Liechtenstein",
+    "continent": "Europe",
+    "description": "Small capital at the foot of the Alps.",
+    "pointsOfInterest": [
+      {
+        "name": "Vaduz Castle",
+        "description": "Residence of the Prince of Liechtenstein."
+      },
+      {
+        "name": "Kunstmuseum Liechtenstein",
+        "description": "Museum of modern and contemporary art."
+      }
+    ]
+  },
+  {
+    "name": "Valletta",
+    "country": "Malta",
+    "continent": "Europe",
+    "description": "Fortified capital and one of the smallest capitals in Europe.",
+    "pointsOfInterest": [
+      {
+        "name": "St. John's Co-Cathedral",
+        "description": "Baroque church with paintings by Caravaggio."
+      },
+      {
+        "name": "Upper Barrakka Gardens",
+        "description": "Gardens with views over the Grand Harbour."
+      }
+    ]
+  },
+  {
+    "name": "Vatican City",
+    "country": "Vatican City",
+    "continent": "Europe",
+    "description": "The smallest country in the world, inside Rome.",
+    "pointsOfInterest": [
+      {
+        "name": "St. Peter's Basilica",
+        "description": "One of the largest churches in the world."
+      },
+      {
+        "name": "Sistine Chapel",
+        "description": "Chapel with ceiling frescoes by Michelangelo."
+      }
+    ]
+  },
+  {
+    "name": "Victoria",
+    "country": "Seychelles",
+    "continent": "Africa",
+    "description": "One of the world's smallest capitals, on the island of Mahé.",
+    "pointsOfInterest": [
+      {
+        "name": "Victoria Clock Tower",
+        "description": "Silver clock tower from 1903, a replica of one in London."
+      },
+      {
+        "name": "Sir Selwyn Selwyn-Clarke Market",
+        "description": "Colourful market with fish, fruit and spices."
+      }
+    ]
+  },
+  {
+    "name": "Vienna",
+    "country": "Austria",
+    "continent": "Europe",
+    "description": "Imperial capital famous for classical music, cafés and palaces.",
+    "pointsOfInterest": [
+      {
+        "name": "Schönbrunn Palace",
+        "description": "Summer residence of the Habsburgs with large gardens."
+      },
+      {
+        "name": "St. Stephen's Cathedral",
+        "description": "Gothic cathedral with a colourful tiled roof."
+      },
+      {
+        "name": "Belvedere",
+        "description": "Baroque palace with Klimt's 'The Kiss'."
+      }
+    ]
+  },
+  {
+    "name": "Vientiane",
+    "country": "Laos",
+    "continent": "Asia",
+    "description": "Calm capital on the banks of the Mekong.",
+    "pointsOfInterest": [
+      {
+        "name": "Pha That Luang",
+        "description": "Golden stupa and the national symbol of Laos."
+      },
+      {
+        "name": "Patuxai",
+        "description": "Victory monument inspired by the Arc de Triomphe."
+      }
+    ]
+  },
+  {
+    "name": "Vilnius",
+    "country": "Lithuania",
+    "continent": "Europe",
+    "description": "Baroque capital with one of the largest old towns in Eastern Europe.",
+    "pointsOfInterest": [
+      {
+        "name": "Gediminas Tower",
+        "description": "Castle tower on a hill above the old town."
+      },
+      {
+        "name": "Užupis",
+        "description": "Artists' district that declared itself a 'republic'."
+      }
+    ]
+  },
+  {
+    "name": "Warsaw",
+    "country": "Poland",
+    "continent": "Europe",
+    "description": "Capital with an old town rebuilt after the Second World War.",
+    "pointsOfInterest": [
+      {
+        "name": "Warsaw Old Town",
+        "description": "UNESCO old town rebuilt after the war."
+      },
+      {
+        "name": "Palace of Culture and Science",
+        "description": "Soviet-era skyscraper with an observation deck."
+      },
+      {
+        "name": "Łazienki Park",
+        "description": "Royal park with the Palace on the Isle."
+      }
+    ]
+  },
+  {
+    "name": "Washington, D.C.",
+    "country": "United States",
+    "continent": "North America",
+    "description": "Capital of the United States, full of monuments and museums.",
+    "pointsOfInterest": [
+      {
+        "name": "Lincoln Memorial",
+        "description": "Monument with a giant statue of Abraham Lincoln."
+      },
+      {
+        "name": "United States Capitol",
+        "description": "Seat of the US Congress."
+      },
+      {
+        "name": "Smithsonian National Air and Space Museum",
+        "description": "Museum about aviation and space travel."
+      }
+    ]
+  },
+  {
+    "name": "Wellington",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "description": "Windy, creative harbour capital.",
+    "pointsOfInterest": [
+      {
+        "name": "Te Papa",
+        "description": "National museum of New Zealand."
+      },
+      {
+        "name": "Wellington Cable Car",
+        "description": "Red cable car to the botanical garden."
+      },
+      {
+        "name": "Mount Victoria",
+        "description": "Hill with panoramic views over the city and harbour."
+      }
+    ]
+  },
+  {
+    "name": "Windhoek",
+    "country": "Namibia",
+    "continent": "Africa",
+    "description": "Clean, quiet capital in the central highlands of Namibia.",
+    "pointsOfInterest": [
+      {
+        "name": "Christuskirche",
+        "description": "Lutheran church from 1910, the city's best-known landmark."
+      },
+      {
+        "name": "Independence Memorial Museum",
+        "description": "Golden museum building about Namibia's road to independence."
+      }
+    ]
+  },
+  {
+    "name": "Yamoussoukro",
+    "country": "Côte d'Ivoire",
+    "continent": "Africa",
+    "description": "Official capital and birthplace of first president Félix Houphouët-Boigny.",
+    "pointsOfInterest": [
+      {
+        "name": "Basilica of Our Lady of Peace",
+        "description": "One of the largest churches in the world, inspired by St. Peter's in Rome."
+      },
+      {
+        "name": "Presidential Palace Lakes",
+        "description": "Lakes around the former presidential palace, famous for their crocodiles."
+      }
+    ]
+  },
+  {
+    "name": "Yaoundé",
+    "country": "Cameroon",
+    "continent": "Africa",
+    "description": "Green capital built on seven hills in the centre of Cameroon.",
+    "pointsOfInterest": [
+      {
+        "name": "Reunification Monument",
+        "description": "Spiral monument celebrating the reunification of French and British Cameroon."
+      },
+      {
+        "name": "Mvog-Betsi Zoo",
+        "description": "Zoo and primate sanctuary with gorillas and chimpanzees."
+      }
+    ]
+  },
+  {
+    "name": "Yaren",
+    "country": "Nauru",
+    "continent": "Oceania",
+    "description": "Government district of Nauru, which has no official capital.",
+    "pointsOfInterest": [
+      {
+        "name": "Moqua Well",
+        "description": "Underground lake in a limestone cave."
+      },
+      {
+        "name": "Anibare Bay",
+        "description": "The most beautiful beach of the island."
+      }
+    ]
+  },
+  {
+    "name": "Yerevan",
+    "country": "Armenia",
+    "continent": "Asia",
+    "description": "One of the oldest continuously inhabited cities, built from pink tuff stone.",
+    "pointsOfInterest": [
+      {
+        "name": "Cascade Complex",
+        "description": "Giant stairway with art and views of Mount Ararat."
+      },
+      {
+        "name": "Matenadaran",
+        "description": "Museum of ancient manuscripts with thousands of documents."
+      },
+      {
+        "name": "Republic Square",
+        "description": "Central square with singing fountains and pink stone buildings."
+      }
+    ]
+  },
+  {
+    "name": "Zagreb",
+    "country": "Croatia",
+    "continent": "Europe",
+    "description": "Capital with an Austro-Hungarian upper and lower town.",
+    "pointsOfInterest": [
+      {
+        "name": "St. Mark's Church",
+        "description": "Church with a colourful tiled roof showing coats of arms."
+      },
+      {
+        "name": "Museum of Broken Relationships",
+        "description": "Museum full of objects from ended relationships."
+      }
+    ]
+  }
+]

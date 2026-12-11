@@ -44,32 +44,6 @@ namespace CityInfo.API.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Cities");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1,
-                            Continent = "North America",
-                            Country = "United States",
-                            Description = "The one with that big park.",
-                            Name = "New York City"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            Continent = "Europe",
-                            Country = "Belgium",
-                            Description = "The one with the cathedral that was never really finished.",
-                            Name = "Antwerp"
-                        },
-                        new
-                        {
-                            Id = 3,
-                            Continent = "Europe",
-                            Country = "France",
-                            Description = "The one with that big tower.",
-                            Name = "Paris"
-                        });
                 });
 
             modelBuilder.Entity("CityInfo.API.Entities.PointOfInterest", b =>
@@ -95,50 +69,6 @@ namespace CityInfo.API.Migrations
                     b.HasIndex("CityId");
 
                     b.ToTable("PointsOfInterest");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1,
-                            CityId = 1,
-                            Description = "The most visited urban park in the United States.",
-                            Name = "Central Park"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            CityId = 1,
-                            Description = "A 102-story skyscraper located in Midtown Manhattan.",
-                            Name = "Empire State Building"
-                        },
-                        new
-                        {
-                            Id = 3,
-                            CityId = 2,
-                            Description = "A Gothic style cathedral, conceived by architects Jan and Pieter Appelmans.",
-                            Name = "Cathedral"
-                        },
-                        new
-                        {
-                            Id = 4,
-                            CityId = 2,
-                            Description = "The the finest example of railway architecture in Belgium.",
-                            Name = "Antwerp Central Station"
-                        },
-                        new
-                        {
-                            Id = 5,
-                            CityId = 3,
-                            Description = "A wrought iron lattice tower on the Champ de Mars, named after engineer Gustave Eiffel.",
-                            Name = "Eiffel Tower"
-                        },
-                        new
-                        {
-                            Id = 6,
-                            CityId = 3,
-                            Description = "The world's largest museum.",
-                            Name = "The Louvre"
-                        });
                 });
 
             modelBuilder.Entity("CityInfo.API.Entities.User", b =>
