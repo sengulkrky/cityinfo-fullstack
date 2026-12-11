@@ -9,7 +9,7 @@ export class PointOfInterestService {
   private readonly http = inject(HttpClient);
 
   private url(cityId: number): string {
-    return `${environment.apiUrl}/v2/cities/${cityId}/pointsofinterest`;
+    return `${environment.apiUrl}/cities/${cityId}/pointsofinterest`;
   }
 
   getPointOfInterest(cityId: number, poiId: number): Observable<PointOfInterest> {

@@ -10,3 +10,8 @@ export interface City extends CityWithoutPointsOfInterest {
   numberOfPointsOfInterest: number;
   pointsOfInterest: PointOfInterest[];
 }
+
+export interface CityRequest {
+  name: string;
+  description: string | null;
+}

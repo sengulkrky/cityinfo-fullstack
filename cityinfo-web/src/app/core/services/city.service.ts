@@ -1,14 +1,14 @@
 import { inject, Service } from '@angular/core';
 import { map, Observable } from 'rxjs';
 import { PagedResult, Pagination } from '../../models/pagination.model';
-import { City, CityWithoutPointsOfInterest } from '../../models/city.model';
+import { City, CityRequest, CityWithoutPointsOfInterest } from '../../models/city.model';
 import { environment } from '../../../environments/environment';
 import { HttpClient, httpResource, HttpResourceRef } from '@angular/common/http';
 
 @Service()
 export class CityService {
   private readonly http = inject(HttpClient);
-  private readonly baseUrl = `${environment.apiUrl}/v2/cities`;
+  private readonly baseUrl = `${environment.apiUrl}/cities`;
 
   getCities(
     searchQuery = '',
@@ -36,5 +36,17 @@ export class CityService {
       url: `${this.baseUrl}/${id()}`,
       params: { includePointsOfInterest: true },
     }));
+  }
+
+  createCity(request: CityRequest): Observable<CityWithoutPointsOfInterest> {
+    return this.http.post<CityWithoutPointsOfInterest>(this.baseUrl, request);
+  }
+
+  updateCity(cityId: number, request: CityRequest): Observable<void> {
+    return this.http.put<void>(`${this.baseUrl}/${cityId}`, request);
+  }
+
+  deleteCity(cityId: number): Observable<void> {
+    return this.http.delete<void>(`${this.baseUrl}/${cityId}`);
   }
 }
