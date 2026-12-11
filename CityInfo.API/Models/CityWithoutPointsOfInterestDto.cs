@@ -16,6 +16,16 @@ public class CityWithoutPointsOfInterestDto
     public string Name { get; set; } = string.Empty;
 
     /// <summary>
+    /// The name of the country
+    /// </summary>
+    public string Country { get; set; } = string.Empty;
+
+    /// <summary>
+    /// The name of the continent
+    /// </summary>
+    public string Continent { get; set; } = string.Empty;
+
+    /// <summary>
     /// The description of the city
     /// </summary>
     public string? Description { get; set; }

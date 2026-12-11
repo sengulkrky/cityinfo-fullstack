@@ -18,16 +18,22 @@ public class CityInfoContext(DbContextOptions<CityInfoContext> options) : DbCont
                 new City("New York City")
                 {
                     Id = 1,
+                    Country = "United States",
+                    Continent = "North America",
                     Description = "The one with that big park."
                 },
                 new City("Antwerp")
                 {
                     Id = 2,
+                    Country = "Belgium",
+                    Continent = "Europe",
                     Description = "The one with the cathedral that was never really finished."
                 },
                 new City("Paris")
                 {
                     Id = 3,
+                    Country = "France",
+                    Continent = "Europe",
                     Description = "The one with that big tower."
                 });
 

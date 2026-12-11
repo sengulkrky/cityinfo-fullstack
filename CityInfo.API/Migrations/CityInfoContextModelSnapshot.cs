@@ -22,6 +22,16 @@ namespace CityInfo.API.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER");
 
+                    b.Property<string>("Continent")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Country")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Description")
                         .HasMaxLength(200)
                         .HasColumnType("TEXT");
@@ -39,18 +49,24 @@ namespace CityInfo.API.Migrations
                         new
                         {
                             Id = 1,
+                            Continent = "North America",
+                            Country = "United States",
                             Description = "The one with that big park.",
                             Name = "New York City"
                         },
                         new
                         {
                             Id = 2,
+                            Continent = "Europe",
+                            Country = "Belgium",
                             Description = "The one with the cathedral that was never really finished.",
                             Name = "Antwerp"
                         },
                         new
                         {
                             Id = 3,
+                            Continent = "Europe",
+                            Country = "France",
                             Description = "The one with that big tower.",
                             Name = "Paris"
                         });
