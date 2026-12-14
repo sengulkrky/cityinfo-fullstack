@@ -8,7 +8,10 @@ public interface ICityInfoRepository
     // ---------- Cities ----------
 
     Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
+        string? continent,
+        string? country,
         string? searchQuery,
+        string? orderBy,
         int pageNumber,
         int pageSize,
         CancellationToken cancellationToken);

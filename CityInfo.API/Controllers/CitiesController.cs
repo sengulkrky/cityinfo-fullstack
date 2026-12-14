@@ -18,7 +18,10 @@ public class CitiesController(ICityInfoRepository cityInfoRepository,
 
     [HttpGet()]
     public async Task<ActionResult<IEnumerable<CityWithoutPointsOfInterestDto>>> GetCities(string? name,
+        string? continent,
+        string? country,
         string? searchQuery,
+        string? orderBy,
         int pageNumber = 1,
         int pageSize = 10,
         CancellationToken cancellationToken = default)
@@ -29,7 +32,10 @@ public class CitiesController(ICityInfoRepository cityInfoRepository,
         }
 
         var (cityEntities, paginationMetadata) = await cityInfoRepository.GetCitiesReadOnlyAsync(name,
+            continent,
+            country,
             searchQuery,
+            orderBy,
             pageNumber,
             pageSize,
             cancellationToken);

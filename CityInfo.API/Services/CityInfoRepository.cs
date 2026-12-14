@@ -10,7 +10,10 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
     // ---------- Cities ----------
 
     public async Task<(IEnumerable<City>, PaginationMetadata?)> GetCitiesReadOnlyAsync(string? name,
+        string? continent,
+        string? country,
         string? searchQuery,
+        string? orderBy,
         int pageNumber, 
         int pageSize,
         CancellationToken cancellationToken)
@@ -25,11 +28,25 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
             collection = collection.Where(c => c.Name == name);
         }
 
+        if (!string.IsNullOrWhiteSpace(continent))
+        {
+            continent = continent.Trim();
+            collection = collection.Where(c => c.Continent == continent);
+        }
+
+        if (!string.IsNullOrWhiteSpace(country))
+        {
+            country = country.Trim();
+            collection = collection.Where(c => c.Country == country);
+        }
+
         // is er een searchQuery?
         if (!string.IsNullOrWhiteSpace(searchQuery))
         {
             searchQuery = searchQuery.Trim().ToLower();
             collection = collection.Where(c => c.Name.ToLower().Contains(searchQuery)
+                || c.Country.ToLower().Contains(searchQuery)
+                || c.Continent.ToLower().Contains(searchQuery)
                 || (c.Description != null && c.Description.ToLower().Contains(searchQuery)));
         }
 
@@ -38,9 +55,17 @@ public class CityInfoRepository(CityInfoContext context) : ICityInfoRepository
             pageSize, 
             pageNumber);
 
+        collection = orderBy switch
+        {
+            "name_desc" => collection.OrderByDescending(c => c.Name),
+            "country" => collection.OrderBy(c => c.Country),
+            "country_desc" => collection.OrderByDescending(c => c.Country),
+            "continent" => collection.OrderBy(c => c.Continent).ThenBy(c => c.Name),
+            _ => collection.OrderBy(c => c.Name)
+        };
+
         var collectionToReturn = await collection
             .AsNoTracking() // ik ga alleen lezen, objecten niet onthouden (sneller)
-            .OrderBy(c => c.Name)
             .Skip(pageSize * (pageNumber - 1))
             .Take(pageSize)
             .ToListAsync(cancellationToken);
