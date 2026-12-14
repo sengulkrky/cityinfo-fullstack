@@ -13,10 +13,11 @@ export class CityService {
   getCities(
     searchQuery = '',
     continent = '',
+    orderBy = 'name',
     pageNumber = 1,
     pageSize = 10,
   ): Observable<PagedResult<CityWithoutPointsOfInterest>> {
-    const params: Record<string, string | number> = { pageNumber, pageSize };
+    const params: Record<string, string | number> = { orderBy, pageNumber, pageSize };
 
     if (searchQuery.trim()) {
       params['searchQuery'] = searchQuery.trim();

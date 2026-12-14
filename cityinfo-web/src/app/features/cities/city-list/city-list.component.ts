@@ -17,18 +17,34 @@ export class CityListComponent {
 
   protected readonly continents = CONTINENTS;
 
+  protected readonly sortOptions = [
+    { value: 'name', label: 'Name (A-Z)' },
+    { value: 'name_desc', label: 'Name (Z-A)' },
+    { value: 'country', label: 'Country (A-Z)' },
+    { value: 'country_desc', label: 'Country (Z-A)' },
+    { value: 'continent', label: 'Continent' },
+  ];
+
   protected readonly searchQuery = signal('');
   protected readonly continent = signal('');
+  protected readonly orderBy = signal('name');
   protected readonly pageNumber = signal(1);
 
   protected readonly citiesResource = rxResource({
     params: () => ({
       search: this.searchQuery(),
       continent: this.continent(),
+      orderBy: this.orderBy(),
       page: this.pageNumber(),
     }),
     stream: ({ params }) =>
-      this.cityService.getCities(params.search, params.continent, params.page, this.pageSize),
+      this.cityService.getCities(
+        params.search,
+        params.continent,
+        params.orderBy,
+        params.page,
+        this.pageSize,
+      ),
   });
 
   protected readonly pagination = computed(() =>
@@ -47,6 +63,11 @@ export class CityListComponent {
 
   protected filterByContinent(continent: string): void {
     this.continent.set(continent);
+    this.pageNumber.set(1);
+  }
+
+  protected sortBy(orderBy: string): void {
+    this.orderBy.set(orderBy);
     this.pageNumber.set(1);
   }
 

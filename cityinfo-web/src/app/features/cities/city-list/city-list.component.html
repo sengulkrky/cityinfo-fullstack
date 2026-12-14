@@ -65,6 +65,19 @@
         <option [value]="c">{{ c }}</option>
       }
     </select>
+
+    <label class="sr-only" for="sort-order">Sort cities</label>
+    <select
+      #sortSelect
+      id="sort-order"
+      class="input sort-select"
+      [value]="orderBy()"
+      (change)="sortBy(sortSelect.value)"
+    >
+      @for (option of sortOptions; track option.value) {
+        <option [value]="option.value">{{ option.label }}</option>
+      }
+    </select>
   </div>
 
   @if (citiesResource.hasValue()) {

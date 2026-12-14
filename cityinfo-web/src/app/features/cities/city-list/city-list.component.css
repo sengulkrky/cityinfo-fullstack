@@ -19,7 +19,8 @@
   max-width: 480px;
 }
 
-.continent-filter {
+.continent-filter,
+.sort-select {
   flex: 0 1 220px;
 }
 
