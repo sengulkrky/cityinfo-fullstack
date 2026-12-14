@@ -16,23 +16,31 @@ export class AuthService {
   private readonly tokenKey = 'cityinfo_token';
   private readonly token = signal<string | null>(localStorage.getItem(this.tokenKey));
 
-  readonly isLoggedIn = computed(() => {
+  private readonly roleClaim = 'http://schemas.microsoft.com/ws/2008/06/identity/claims/role';
+
+  private readonly payload = computed(() => {
     const token = this.token();
 
     if (!token) {
-      return false;
+      return null;
     }
 
     try {
       const payloadBase64 = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
-      const payloadJson = atob(payloadBase64);
-      const payload: { exp: number } = JSON.parse(payloadJson);
-
-      return payload.exp * 1000 > Date.now();
+      return JSON.parse(atob(payloadBase64)) as Record<string, unknown> & { exp: number };
     } catch {
-      return false;
+      return null;
     }
   });
+
+  readonly isLoggedIn = computed(() => {
+    const payload = this.payload();
+    return payload !== null && payload.exp * 1000 > Date.now();
+  });
+
+  readonly isAdmin = computed(
+    () => this.isLoggedIn() && this.payload()?.[this.roleClaim] === 'Admin',
+  );
 
   register(request: RegisterRequest): Observable<User> {
     return this.http.post<User>(`${this.baseUrl}/register`, request);

@@ -2,8 +2,9 @@ import { Component, computed, inject, input, numberAttribute, signal } from '@an
 import { CityService } from '../../../core/services/city.service';
 import { PointOfInterestService } from '../../../core/services/point-of-interest.service';
 import { firstValueFrom } from 'rxjs';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { HttpErrorResponse } from '@angular/common/http';
+import { AuthService } from '../../../core/services/auth.service';
 
 @Component({
   imports: [RouterLink],
@@ -14,6 +15,30 @@ import { HttpErrorResponse } from '@angular/common/http';
 export class CityDetailComponent {
   private readonly cityService = inject(CityService);
   private readonly pointsOfInterestService = inject(PointOfInterestService);
+
+  private readonly authService = inject(AuthService);
+  private readonly router = inject(Router);
+
+  protected readonly isAdmin = this.authService.isAdmin;
+
+  protected async deleteCity(cityName: string): Promise<void> {
+    if (!confirm(`Are you sure you want to delete ${cityName} and all its points of interest?`)) {
+      return;
+    }
+
+    this.deleteError.set(null);
+
+    try {
+      await firstValueFrom(this.cityService.deleteCity(this.id()));
+      this.router.navigate(['/cities']);
+    } catch (error) {
+      if (error instanceof HttpErrorResponse && error.status === 403) {
+        this.deleteError.set('Only admins can delete cities.');
+      } else {
+        this.deleteError.set(`Could not delete ${cityName}. Please try again.`);
+      }
+    }
+  }
 
   readonly id = input.required<number, string>({ transform: numberAttribute });
 
