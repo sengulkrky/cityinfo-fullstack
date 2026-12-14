@@ -6,10 +6,21 @@
   gap: 16px;
 }
 
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 .search {
   position: relative;
+  flex: 1 1 320px;
   max-width: 480px;
-  margin-top: 24px;
+}
+
+.continent-filter {
+  flex: 0 1 220px;
 }
 
 .search-icon {

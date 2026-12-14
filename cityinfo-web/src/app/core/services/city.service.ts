@@ -12,6 +12,7 @@ export class CityService {
 
   getCities(
     searchQuery = '',
+    continent = '',
     pageNumber = 1,
     pageSize = 10,
   ): Observable<PagedResult<CityWithoutPointsOfInterest>> {
@@ -19,6 +20,10 @@ export class CityService {
 
     if (searchQuery.trim()) {
       params['searchQuery'] = searchQuery.trim();
+    }
+
+    if (continent) {
+      params['continent'] = continent;
     }
 
     return this.http

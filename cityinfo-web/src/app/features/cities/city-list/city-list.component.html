@@ -21,35 +21,51 @@
       New city
     </a>
   </div>
-  <form class="search" (submit)="search($event, searchBox.value)">
-    <label class="sr-only" for="city-search">Search a city</label>
+  <div class="filters">
+    <form class="search" (submit)="search($event, searchBox.value)">
+      <label class="sr-only" for="city-search">Search a city</label>
 
-    <span class="search-icon">
-      <svg
-        width="20"
-        height="20"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <circle cx="11" cy="11" r="7" />
-        <path d="M21 21l-4.3-4.3" />
-      </svg>
-    </span>
+      <span class="search-icon">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.3-4.3" />
+        </svg>
+      </span>
 
-    <input
-      #searchBox
-      id="city-search"
-      class="input search-input"
-      type="search"
-      placeholder="Search a city…"
-      [value]="searchQuery()"
-    />
-  </form>
+      <input
+        #searchBox
+        id="city-search"
+        class="input search-input"
+        type="search"
+        placeholder="Search a city, country or continent..."
+        [value]="searchQuery()"
+      />
+    </form>
+
+    <label class="sr-only" for="continent-filter">Filter by continent</label>
+    <select
+      #continentSelect
+      id="continent-filter"
+      class="input continent-filter"
+      [value]="continent()"
+      (change)="filterByContinent(continentSelect.value)"
+    >
+      <option value="">All continents</option>
+      @for (c of continents; track c) {
+        <option [value]="c">{{ c }}</option>
+      }
+    </select>
+  </div>
 
   @if (citiesResource.hasValue()) {
     @let items = citiesResource.value()?.items ?? [];
